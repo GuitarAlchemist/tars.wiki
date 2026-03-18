@@ -40,5 +40,6 @@ All three repos are governed by the **[Demerzel](https://github.com/GuitarAlchem
 
 - [[Home]] -- This page
 - [[Architecture]] -- System structure, layers, key components
+- [[Grammars]] -- Probabilistic grammars, constrained decoding, governance artifact generation
 - [[Governance]] -- Demerzel constitutional hierarchy, tetravalent logic
 - [[Getting Started]] -- Clone, build, contribute
