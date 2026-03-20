@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-19 22:53:47 -0400 | GuitarAlchemist | feat: Streeling research modules — types, weights, cycle executor, 8 tests |
 | 2026-03-18 00:59:21 -0400 | GuitarAlchemist | Merge branch 'main' of https://github.com/GuitarAlchemist/tars |
 | 2026-03-18 00:59:08 -0400 | Stephane Pareilleux | feat: Grammar × ML Bridge — marry TARS distillation with ix pipelines (#12) |
 | 2026-03-18 00:48:18 -0400 | GuitarAlchemist | Merge branch 'main' of https://github.com/GuitarAlchemist/tars |
@@ -25,7 +26,6 @@
 | 2026-03-14 21:54:44 -0400 | Stephane Pareilleux | Merge pull request #7 from GuitarAlchemist/feat/demerzel-governance |
 | 2026-03-14 21:44:43 -0400 | GuitarAlchemist | feat: benchmark system, LLM factory unification, repo cleanup |
 | 2026-03-14 21:30:20 -0400 | Stephane Pareilleux | Merge pull request #6 from GuitarAlchemist/feat/demerzel-governance |
-| 2026-03-14 21:29:53 -0400 | GuitarAlchemist | feat: add Demerzel governance submodule + ix MCP federation |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-20 02:41 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-20 02:57 UTC.*
