@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-21 02:40:43 -0400 | GuitarAlchemist | chore: Bump Demerzel submodule to latest (cycle 002) |
+| 2026-03-21 02:38:32 -0400 | GuitarAlchemist | fix(deps): Bump System.Text.Json 8.0.0 -> 8.0.5 in legacy projects |
 | 2026-03-20 08:50:49 -0400 | GuitarAlchemist | chore: Bump Demerzel submodule to latest (autonomous driver, memristive-markov) |
 | 2026-03-19 22:53:47 -0400 | GuitarAlchemist | feat: Streeling research modules — types, weights, cycle executor, 8 tests |
 | 2026-03-18 00:59:21 -0400 | GuitarAlchemist | Merge branch 'main' of https://github.com/GuitarAlchemist/tars |
@@ -24,8 +26,6 @@
 | 2026-03-14 22:16:26 -0400 | GuitarAlchemist | docs: make v2 official — root README, CI targeting v2 |
 | 2026-03-14 22:05:43 -0400 | Stephane Pareilleux | Merge pull request #8 from GuitarAlchemist/feat/demerzel-governance |
 | 2026-03-14 22:05:28 -0400 | GuitarAlchemist | fix: address Codex review — JSON serialization, FSI timeout, retry timing |
-| 2026-03-14 21:54:44 -0400 | Stephane Pareilleux | Merge pull request #7 from GuitarAlchemist/feat/demerzel-governance |
-| 2026-03-14 21:44:43 -0400 | GuitarAlchemist | feat: benchmark system, LLM factory unification, repo cleanup |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-20 13:04 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-21 06:44 UTC.*
