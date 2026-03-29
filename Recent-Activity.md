@@ -6,6 +6,16 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-29 03:39:23 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-03-29 02:35:59 +0000 | demerzel-bot | chore: update Demerzel submodule (7 commits) |
+| 2026-03-29 01:59:19 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-03-29 01:55:15 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
+| 2026-03-28 12:18:52 +0000 | demerzel-bot | chore: update Demerzel submodule (7 commits) |
+| 2026-03-28 03:07:30 -0400 | Stephane Pareilleux | fix: fallback to github.token when PAT_TOKEN secret is not configured |
+| 2026-03-28 02:22:54 -0400 | Stephane Pareilleux | chore: update Demerzel submodule to latest master |
+| 2026-03-27 18:54:42 -0400 | GuitarAlchemist | feat: auto-update Demerzel submodule with smart threshold |
+| 2026-03-26 23:00:24 -0400 | GuitarAlchemist | fix: update System.Text.Json to patched versions (8.0.6/9.0.5) |
+| 2026-03-26 22:56:21 -0400 | GuitarAlchemist | chore: bump Demerzel submodule to latest |
 | 2026-03-21 02:40:43 -0400 | GuitarAlchemist | chore: Bump Demerzel submodule to latest (cycle 002) |
 | 2026-03-21 02:38:32 -0400 | GuitarAlchemist | fix(deps): Bump System.Text.Json 8.0.0 -> 8.0.5 in legacy projects |
 | 2026-03-20 08:50:49 -0400 | GuitarAlchemist | chore: Bump Demerzel submodule to latest (autonomous driver, memristive-markov) |
@@ -16,16 +26,6 @@
 | 2026-03-18 00:47:08 -0400 | Stephane Pareilleux | feat: typed grammar distillation — extract reusable rules from traces (#11) |
 | 2026-03-18 00:07:03 -0400 | GuitarAlchemist | feat: Add grammar-constrained governance generation for Demerzel artifacts |
 | 2026-03-17 23:50:40 -0400 | GuitarAlchemist | feat: Update Demerzel submodule (144 commits) + add governance state dir |
-| 2026-03-17 20:09:46 -0400 | GuitarAlchemist | feat: Adopt Demerzel governance integration (#12) |
-| 2026-03-17 00:15:53 -0400 | Stephane Pareilleux | feat: AI Functions, ix convolution, CLAUDE.md, MCP registration, README overhaul (#10) |
-| 2026-03-15 02:02:19 -0400 | Stephane Pareilleux | Merge pull request #9 from GuitarAlchemist/docs/ix-ml-pipeline |
-| 2026-03-15 02:02:08 -0400 | GuitarAlchemist | docs: add ix ML integration section to README |
-| 2026-03-15 01:40:56 -0400 | GuitarAlchemist | feat: declarative agent definitions from Markdown + YAML frontmatter |
-| 2026-03-14 22:46:13 -0400 | GuitarAlchemist | fix: guard PromotionIndex tests for CI (no local data) |
-| 2026-03-14 22:21:45 -0400 | GuitarAlchemist | fix: skip Docker-dependent tests in CI |
-| 2026-03-14 22:16:26 -0400 | GuitarAlchemist | docs: make v2 official — root README, CI targeting v2 |
-| 2026-03-14 22:05:43 -0400 | Stephane Pareilleux | Merge pull request #8 from GuitarAlchemist/feat/demerzel-governance |
-| 2026-03-14 22:05:28 -0400 | GuitarAlchemist | fix: address Codex review — JSON serialization, FSI timeout, retry timing |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-22 20:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-29 06:20 UTC.*
