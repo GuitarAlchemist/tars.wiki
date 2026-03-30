@@ -6,6 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-03-30 18:27:54 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-03-30 05:17:00 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-03-30 04:38:47 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-03-30 03:34:50 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-03-30 03:03:40 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-03-30 00:43:06 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-03-29 06:20:51 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-03-29 03:39:23 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-03-29 02:35:59 +0000 | demerzel-bot | chore: update Demerzel submodule (7 commits) |
 | 2026-03-29 01:59:19 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
@@ -19,13 +26,6 @@
 | 2026-03-21 02:40:43 -0400 | GuitarAlchemist | chore: Bump Demerzel submodule to latest (cycle 002) |
 | 2026-03-21 02:38:32 -0400 | GuitarAlchemist | fix(deps): Bump System.Text.Json 8.0.0 -> 8.0.5 in legacy projects |
 | 2026-03-20 08:50:49 -0400 | GuitarAlchemist | chore: Bump Demerzel submodule to latest (autonomous driver, memristive-markov) |
-| 2026-03-19 22:53:47 -0400 | GuitarAlchemist | feat: Streeling research modules — types, weights, cycle executor, 8 tests |
-| 2026-03-18 00:59:21 -0400 | GuitarAlchemist | Merge branch 'main' of https://github.com/GuitarAlchemist/tars |
-| 2026-03-18 00:59:08 -0400 | Stephane Pareilleux | feat: Grammar × ML Bridge — marry TARS distillation with ix pipelines (#12) |
-| 2026-03-18 00:48:18 -0400 | GuitarAlchemist | Merge branch 'main' of https://github.com/GuitarAlchemist/tars |
-| 2026-03-18 00:47:08 -0400 | Stephane Pareilleux | feat: typed grammar distillation — extract reusable rules from traces (#11) |
-| 2026-03-18 00:07:03 -0400 | GuitarAlchemist | feat: Add grammar-constrained governance generation for Demerzel artifacts |
-| 2026-03-17 23:50:40 -0400 | GuitarAlchemist | feat: Update Demerzel submodule (144 commits) + add governance state dir |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-29 06:20 UTC.*
+*Auto-generated from git history. Last synced: 2026-03-30 22:17 UTC.*
