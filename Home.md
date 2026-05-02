@@ -54,53 +54,53 @@ dotnet run --project src/Tars.Interface.Cli -- evolve --loop 3 --benchmark
 
 # TARS — Neuro-Symbolic Self-Improving Agent System
 
+F# agent system with WoT DSL, evolution pipeline, and MCP tool surface. Part of the GuitarAlchemist ecosystem (tars + ix + ga + Demerzel).
+
 ## Build & Test
 
 ```bash
-cd v2
-dotnet build          # build everything
-dotnet test           # run all tests (~820 tests, 4 skipped for Docker)
+cd v2                 # working directory is v2/, not repo root
+dotnet build          # full build
+dotnet test           # ~820 tests (4 skipped for Docker)
 ```
 
-Working directory is **`v2/`**, not the repo root.
-Solution: `v2/Tars.sln` — target framework: `net10.0`.
+Solution: `v2/Tars.sln`, target: `net10.0`.
 
-## Project Layout
+## Layout
 
-```
-v2/
-├── src/
-│   ├── Tars.Kernel/          # Core abstractions, event bus
-│   ├── Tars.Core/            # Domain types, workflow engine
-│   ├── Tars.DSL/             # WoT DSL parser & compiler (.wot.trsx)
-│   ├── Tars.Llm/             # LLM providers, constrained decoding
-│   ├── Tars.Cortex/          # Agent brain — PatternSelector, WoT agent
-│   ├── Tars.Evolution/       # Promotion pipeline, grammar governor, breeding
-│   ├── Tars.Tools/           # Tool registry, MCP tool adapter
-│   ├── Tars.Knowledge/       # Vector store, knowledge ledger
-│   ├── Tars.Graph/           # Knowledge graph, temporal graph
-│   ├── Tars.Symbolic/        # Symbolic reflection, LPA
-│   ├── Tars.Security/        # Credential vault, policy engine
-│   ├── Tars.Connectors/      # External service connectors
-│   ├── Tars.Sandbox/         # Docker sandboxed execution
-│   ├── Tars.Metascript/      # Legacy scripting (frozen — no new features)
-│   ├── Tars.Interface.Cli/   # CLI entry point + all commands
-│   └── Tars.Interface.Ui/    # Blazor web UI (experimental)
-├── tests/Tars.Tests/         # Single test project, xUnit
-├── agents/                   # Declarative agent definitions (.md)
-├── grammars/                 # EBNF grammars for constrained decoding
-├── puzzles/                  # WoT puzzle benchmarks
-└── docs/                     # Architecture, roadmap, plans
+Projects under `v2/src/`. Full layout in `README.md`. Key projects:
+
+- `Tars.Kernel` / `Tars.Core` — abstractions, workflow engine
+- `Tars.DSL` — WoT DSL parser (`.wot.trsx`)
+- `Tars.Cortex` / `Tars.Evolution` — agent brain, promotion pipeline
+- `Tars.Llm` — LLM providers, constrained decoding
+- `Tars.Tools` — tool registry, MCP adapter
+- `Tars.Interface.Cli` — CLI entry point + all commands
+
+Agents in `v2/agents/*.md` (markdown + YAML frontmatter). Grammars in `v2/grammars/`.
+
+## Conventions
+
+- **F# throughout** — functional-first, immutable types, `Result<>` for errors.
+- **LLM access**: always use `LlmFactory.create(logger)`. Never instantiate `DefaultLlmService` directly.
+- **Warnings as errors**: `TreatWarningsAsErrors=true` (NU1608 exempted in `Directory.Build.props`).
+- **DSL**: WoT (`.wot.trsx`) is primary. Metascript is **frozen** — no new features.
+- **Tests**: all in `tests/Tars.Tests/`, xUnit, fixtures via `Content` copy in `.fsproj`.
+
+## CLI
+
+```bash
+dotnet run --project src/Tars.Interface.Cli -- <command>
 ```
 
-## Key Conventions
+Commands: `agent run`, `evolve`, `benchmark code`, `promote`, `grammar`, `mcp server`, `diag`, `chat`, `wot <file>`. See `--help` for each.
 
-- **F# throughout** — functional-first, immutable types, `Result<>` for errors
-- **LLM access**: Always use `LlmFactory.create(logger)` — never instantiate `DefaultLlmService` directly
-- **CLI commands**: Each in `src/Tars.Interface.Cli/Commands/`, routed from `Program.fs`
-- **Agent definitions**: Markdown + YAML frontmatter in `agents/*.md`, loaded by `AgentRegistry`
-- **Tests**: All in `tests/Tars.Tests/`, fixtures via `Content` copy in `.fsproj`
-- **Warnings as errors**: `TreatWarningsAsErrors=true` (NU1608 exempted in `Directory.Build.props`)
-- **DSL**: WoT (.wot.trsx) is the primary workflow language; Metascript is frozen
+## Cross-Repo
+
+Three repos via MCP/CLI bridges: **tars** (this repo, agent system), **ix** (`~/source/repos/ix`, Rust MCTS/skill engine), **ga** (`~/source/repos/ga`, music theory). Filesystem: `~/.tars/promotion/index.json`, `~/.ga/traces/`, `~/.ga/agents/`.
+
+## Known Issues
+
+- NU1608 FSharp.Core version mismatch — suppressed, harmless.
 
 [Full CLAUDE.md](https://github.com/GuitarAlchemist/tars/blob/master/CLAUDE.md)

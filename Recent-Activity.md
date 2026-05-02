@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-03-30 22:17:32 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-03-30 18:27:54 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-03-30 05:17:00 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-03-30 04:38:47 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-03-30 03:34:50 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-03-30 03:03:40 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-03-30 00:43:06 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-03-29 06:20:51 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-03-29 03:39:23 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-03-29 02:35:59 +0000 | demerzel-bot | chore: update Demerzel submodule (7 commits) |
-| 2026-03-29 01:59:19 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-03-29 01:55:15 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
-| 2026-03-28 12:18:52 +0000 | demerzel-bot | chore: update Demerzel submodule (7 commits) |
-| 2026-03-28 03:07:30 -0400 | Stephane Pareilleux | fix: fallback to github.token when PAT_TOKEN secret is not configured |
-| 2026-03-28 02:22:54 -0400 | Stephane Pareilleux | chore: update Demerzel submodule to latest master |
-| 2026-03-27 18:54:42 -0400 | GuitarAlchemist | feat: auto-update Demerzel submodule with smart threshold |
-| 2026-03-26 23:00:24 -0400 | GuitarAlchemist | fix: update System.Text.Json to patched versions (8.0.6/9.0.5) |
-| 2026-03-26 22:56:21 -0400 | GuitarAlchemist | chore: bump Demerzel submodule to latest |
-| 2026-03-21 02:40:43 -0400 | GuitarAlchemist | chore: Bump Demerzel submodule to latest (cycle 002) |
-| 2026-03-21 02:38:32 -0400 | GuitarAlchemist | fix(deps): Bump System.Text.Json 8.0.0 -> 8.0.5 in legacy projects |
+| 2026-05-01 18:32:42 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-04-30 18:39:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-29 18:40:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-28 18:41:40 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-27 18:37:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-24 18:22:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-23 18:34:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-22 18:32:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-21 18:32:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-20 18:30:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-19 21:34:36 -0400 | GuitarAlchemist | feat(evolution): ingest_chatbot_claims MCP tool |
+| 2026-04-19 21:34:36 -0400 | GuitarAlchemist | feat(graph): JSONL append-only persistence for knowledge graph |
+| 2026-04-19 21:34:36 -0400 | GuitarAlchemist | fix(mcp): emit spec-compliant JSON-RPC responses |
+| 2026-04-17 18:25:40 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-17 03:55:50 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-04-16 23:55:08 -0400 | GuitarAlchemist | chore: add .mailmap for contributor identity canonicalization |
+| 2026-04-17 01:01:33 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-04-16 20:59:25 -0400 | GuitarAlchemist | docs(claude): trim CLAUDE.md 141 → 55 lines (harness engineering) |
+| 2026-04-16 18:35:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-04-15 18:33:58 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-03-31 01:14 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-02 04:35 UTC.*
