@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-02 20:25:43 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-02 20:21:47 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-02 20:15:45 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-02 04:35:09 +0000 | demerzel-bot | chore: update Demerzel submodule (6 commits) |
 | 2026-05-01 18:32:42 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-04-30 18:39:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-04-17 18:25:40 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-04-17 03:55:50 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-04-16 23:55:08 -0400 | GuitarAlchemist | chore: add .mailmap for contributor identity canonicalization |
-| 2026-04-17 01:01:33 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-04-16 20:59:25 -0400 | GuitarAlchemist | docs(claude): trim CLAUDE.md 141 → 55 lines (harness engineering) |
-| 2026-04-16 18:35:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-02 20:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-02 22:22 UTC.*
