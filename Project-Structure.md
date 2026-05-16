@@ -6,6 +6,8 @@
 .
 .claude
 .claude/commands
+.claude/hooks
+.claude/skills
 .tars
 .tars/achievements
 .tars/agents
@@ -41,8 +43,6 @@
 .tars/system
 .tars/tests
 .tars/todos
-.tars/traces
-.tars/ui
 ```
 
 ---

@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-15 20:14:52 -0400 | Stephane Pareilleux | feat(quality): schema-pin sidecar for v2/baselines/** golden artifacts (#21) |
+| 2026-05-15 20:14:49 -0400 | Stephane Pareilleux | feat: Karpathy/Cherny session-digest discipline + /correct skill + CI (#20) |
+| 2026-05-16 00:14:18 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-15 18:41:48 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-05-14 18:45:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-05-13 18:47:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-05-02 20:21:47 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-02 20:15:45 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-02 04:35:09 +0000 | demerzel-bot | chore: update Demerzel submodule (6 commits) |
-| 2026-05-01 18:32:42 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-04-30 18:39:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-04-29 18:40:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-16 00:14 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-16 00:15 UTC.*
