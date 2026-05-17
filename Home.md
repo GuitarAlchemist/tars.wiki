@@ -6,46 +6,42 @@
 
 ## Overview
 
-# TARS - Thinking, Acting, Reasoning System
+# TARS — Thinking, Acting, Reasoning System
 
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4)](https://dotnet.microsoft.com/)
 [![F#](https://img.shields.io/badge/F%23-Functional-378BBA)](https://fsharp.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Tests](https://img.shields.io/badge/Tests-819%20passing-brightgreen)]()
+[![Tests](https://img.shields.io/badge/Tests-~820%20passing-brightgreen)]()
 
-A modular, self-improving AI agent framework built in F#. Combines neuro-symbolic reasoning, multi-agent orchestration, probabilistic grammars, and a closed-loop evolution pipeline.
+Modular, self-improving F# agent framework — neuro-symbolic reasoning, multi-agent orchestration, probabilistic grammars, closed-loop evolution. Part of a four-repo ecosystem (`tars` + [`ga`](https://github.com/GuitarAlchemist/ga) + [`ix`](https://github.com/GuitarAlchemist/ix) + [`Demerzel`](https://github.com/GuitarAlchemist/Demerzel)).
 
-> *LLMs as stochastic generators + Symbolic systems as memory, law, and self-control.*
+> *LLMs as stochastic generators + symbolic systems as memory, law, and self-control.*
+
+> **Agent-facing canonical docs:** [`CLAUDE.md`](./CLAUDE.md) (breadcrumb-style). Full v2 docs: [`v2/README.md`](./v2/README.md).
 
 ---
 
 ## Quick Start
 
-The active project lives in [`v2/`](./v2/). All development happens there.
+All active development lives in [`v2/`](./v2/).
 
 ```bash
 cd v2
 dotnet build
-dotnet test          # 819 tests passing
-```
+dotnet test                        # ~820 tests (4 skipped — Docker-gated)
+dotnet format --verify-no-changes
 
-Interactive chat:
-
-```bash
+# Interactive chat
 dotnet run --project src/Tars.Interface.Cli -- chat
-```
 
-Agent-based reasoning:
-
-```bash
+# Agent reasoning (Workflow-of-Thought)
 dotnet run --project src/Tars.Interface.Cli -- agent run "Explain photosynthesis step by step"
-```
 
-Self-improvement loop:
-
-```bash
+# Self-improvement loop
 dotnet run --project src/Tars.Interface.Cli -- evolve --loop 3 --benchmark
 ```
+
+Repo harness verification: `pwsh Scripts/verify.ps1`.
 
 ---
 

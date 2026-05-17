@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-05-17 17:36:08 -0400 | Stephane Pareilleux | feat(install-audit): close 7 deductions + AGENTS.md (59 -> 110) (#29) |
+| 2026-05-16 22:04:48 -0400 | Stephane Pareilleux | docs: refresh tars README — 42 days stale (#28) |
+| 2026-05-17 02:03:48 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-16 18:22:06 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
+| 2026-05-16 10:52:46 -0400 | Stephane Pareilleux | Merge pull request #27 from GuitarAlchemist/pin-agent-blackbox-beta |
+| 2026-05-16 10:45:11 -0400 | GuitarAlchemist | ci: pin agent blackbox beta release |
+| 2026-05-16 02:50:29 -0400 | Stephane Pareilleux | Merge pull request #26 from GuitarAlchemist/fix-netlify-path-filter |
+| 2026-05-16 02:47:14 -0400 | GuitarAlchemist | ci: filter netlify previews |
+| 2026-05-16 02:32:55 -0400 | Stephane Pareilleux | ci: add agent blackbox risk report (#25) |
+| 2026-05-16 06:29:47 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-15 21:37:35 -0400 | Stephane Pareilleux | fix(tests): Assert.Equal<string list> -> Assert.Equal<string> (#24) |
+| 2026-05-16 01:29:46 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-16 00:58:17 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-15 20:57:52 -0400 | Stephane Pareilleux | feat(ci): qa-verdict-dispatch.yml — sender to Demerzel tribunal (#22) |
+| 2026-05-16 00:25:24 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-05-16 00:15:10 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-15 20:14:52 -0400 | Stephane Pareilleux | feat(quality): schema-pin sidecar for v2/baselines/** golden artifacts (#21) |
 | 2026-05-15 20:14:49 -0400 | Stephane Pareilleux | feat: Karpathy/Cherny session-digest discipline + /correct skill + CI (#20) |
 | 2026-05-16 00:14:18 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-05-15 18:41:48 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-14 18:45:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-13 18:47:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-12 18:46:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-11 18:47:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-08 18:40:05 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-07 18:43:54 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-06 18:43:35 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-05 18:41:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-05 06:57:05 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
-| 2026-05-05 04:13:26 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-04 18:42:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-02 22:22:31 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-02 20:25:43 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-02 20:21:47 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-02 20:15:45 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-02 04:35:09 +0000 | demerzel-bot | chore: update Demerzel submodule (6 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-05-16 00:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-05-17 21:36 UTC.*
