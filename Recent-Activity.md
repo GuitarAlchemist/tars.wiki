@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-20 20:21:35 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-06-20 16:12:29 -0400 | Stephane Pareilleux | docs(context): seed CONTEXT.md domain glossary (#39) |
+| 2026-06-19 18:45:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-06-18 18:58:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-06-17 19:00:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-06-16 19:20:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-06-15 19:27:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-06-14 20:57:08 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-06-14 16:56:36 -0400 | Stephane Pareilleux | chore(skills): install aihero methodology skill set (project-scoped) (#38) |
 | 2026-06-14 18:39:08 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-06-14 12:22:43 -0400 | Stephane Pareilleux | fix(evolution): make PromotionIndex tests hermetic (kill order-dependent flake) (#37) |
@@ -18,14 +26,6 @@
 | 2026-06-09 18:54:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-06-08 18:59:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-06-05 18:48:03 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-06-04 18:57:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-03 19:30:23 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-02 19:25:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-01 19:45:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-30 02:01:15 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-05-29 19:01:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-28 19:02:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-05-27 18:57:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-14 20:56 UTC.*
+*Auto-generated from git history. Last synced: 2026-06-21 03:58 UTC.*
