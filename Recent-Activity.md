@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-21 15:24:46 -0400 | Stephane Pareilleux | docs: reference Matt Pocock's AI-coding dictionary in CLAUDE.md (#54) |
 | 2026-06-20 20:21:35 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-06-20 16:12:29 -0400 | Stephane Pareilleux | docs(context): seed CONTEXT.md domain glossary (#39) |
 | 2026-06-19 18:45:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-06-10 19:03:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-06-09 18:54:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-06-08 18:59:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-05 18:48:03 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-21 17:25 UTC.*
+*Auto-generated from git history. Last synced: 2026-06-21 19:59 UTC.*
