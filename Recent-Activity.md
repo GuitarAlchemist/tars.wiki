@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-06-21 15:24:46 -0400 | Stephane Pareilleux | docs: reference Matt Pocock's AI-coding dictionary in CLAUDE.md (#54) |
-| 2026-06-20 20:21:35 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-06-20 16:12:29 -0400 | Stephane Pareilleux | docs(context): seed CONTEXT.md domain glossary (#39) |
-| 2026-06-19 18:45:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-18 18:58:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-17 19:00:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-16 19:20:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-15 19:27:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-14 20:57:08 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-06-14 16:56:36 -0400 | Stephane Pareilleux | chore(skills): install aihero methodology skill set (project-scoped) (#38) |
-| 2026-06-14 18:39:08 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-06-14 12:22:43 -0400 | Stephane Pareilleux | fix(evolution): make PromotionIndex tests hermetic (kill order-dependent flake) (#37) |
-| 2026-06-14 12:02:43 -0400 | Stephane Pareilleux | chore(aihero): discipline + /teach skill (#35) |
-| 2026-06-14 11:55:29 -0400 | Stephane Pareilleux | chore(agent-blackbox): bump AGENT_BLACKBOX_REF to 90ed651 (case-insensitive harness-audit) (#36) |
-| 2026-06-14 14:32:47 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-06-12 18:49:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-11 19:09:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-10 19:03:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-09 18:54:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-06-08 18:59:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-06-28 09:01:21 -0400 | Stephane Pareilleux | Design safe second-brain MCP and A2A exposure (#125) |
+| 2026-06-28 09:01:03 -0400 | Stephane Pareilleux | Design replayable harness loop for closure runs and memory updates (#119) |
+| 2026-06-28 09:00:48 -0400 | Stephane Pareilleux | Design source-grounded synthesis and evidence bundle contracts (#113) |
+| 2026-06-28 09:00:31 -0400 | Stephane Pareilleux | Define second-brain memory object contracts and provenance model (#109) |
+| 2026-06-28 02:16:39 -0400 | Stephane Pareilleux | Add governed cloud-agent seam design (#122) |
+| 2026-06-28 02:16:27 -0400 | Stephane Pareilleux | Connect second-brain harness to Streeling research loops (#123) |
+| 2026-06-28 02:16:15 -0400 | Stephane Pareilleux | Design memory-to-action workflow for second-brain findings (#121) |
+| 2026-06-28 02:16:05 -0400 | Stephane Pareilleux | Design research-to-issue factory for agent delegation (#120) |
+| 2026-06-28 02:15:10 -0400 | Stephane Pareilleux | Define AFK cloud-agent backpressure and locking model (#127) |
+| 2026-06-28 02:14:58 -0400 | Stephane Pareilleux | Add cloud-agent PR hygiene and duplicate detection policy (#126) |
+| 2026-06-28 02:14:31 -0400 | Stephane Pareilleux | Add repo-readable cloud-agent skills for AFK delegation (#124) |
+| 2026-06-28 02:02:09 -0400 | Stephane Pareilleux | Define research-driven agent delegation policy (#112) |
+| 2026-06-28 01:53:32 -0400 | Stephane Pareilleux | Define research digest contracts for technology-watch loop (#110) |
+| 2026-06-28 01:53:24 -0400 | Stephane Pareilleux | Define compounding-improvement metrics for second-brain harness (#108) |
+| 2026-06-28 01:03:12 -0400 | Stephane Pareilleux | Document external second-brain patterns for the TARS harness |
+| 2026-06-25 00:22:44 -0400 | Stephane Pareilleux | feat(afk): seed Jules prompt with TARS conventions (#64) |
+| 2026-06-24 23:41:28 -0400 | Stephane Pareilleux | docs(plans): PRD — loop-engineering AFK improvements (#62) |
+| 2026-06-24 23:25:45 -0400 | Stephane Pareilleux | ci: CI Health Sweeper — L1 report-only loop (#61) |
+| 2026-06-24 23:17:27 -0400 | Stephane Pareilleux | feat(governance): haltable AFK loop + Jules API trigger (#59) |
+| 2026-06-24 22:35:12 -0400 | Stephane Pareilleux | ci(jules): AFK auto-delegate + fix always-red CI (#57) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-25 01:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-06-28 16:03 UTC.*
