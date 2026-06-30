@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-06-30 09:55:19 -0400 | Stephane Pareilleux | docs(agents): port Matt Pocock anti-ball-of-mud skill for AFK agents (#146) |
+| 2026-06-30 09:55:16 -0400 | Stephane Pareilleux | ci: fix Demerzel auto-update push race + add self-hosted CI lane (#144) |
 | 2026-06-28 09:01:21 -0400 | Stephane Pareilleux | Design safe second-brain MCP and A2A exposure (#125) |
 | 2026-06-28 09:01:03 -0400 | Stephane Pareilleux | Design replayable harness loop for closure runs and memory updates (#119) |
 | 2026-06-28 09:00:48 -0400 | Stephane Pareilleux | Design source-grounded synthesis and evidence bundle contracts (#113) |
@@ -24,8 +26,6 @@
 | 2026-06-25 00:22:44 -0400 | Stephane Pareilleux | feat(afk): seed Jules prompt with TARS conventions (#64) |
 | 2026-06-24 23:41:28 -0400 | Stephane Pareilleux | docs(plans): PRD — loop-engineering AFK improvements (#62) |
 | 2026-06-24 23:25:45 -0400 | Stephane Pareilleux | ci: CI Health Sweeper — L1 report-only loop (#61) |
-| 2026-06-24 23:17:27 -0400 | Stephane Pareilleux | feat(governance): haltable AFK loop + Jules API trigger (#59) |
-| 2026-06-24 22:35:12 -0400 | Stephane Pareilleux | ci(jules): AFK auto-delegate + fix always-red CI (#57) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-30 03:21 UTC.*
+*Auto-generated from git history. Last synced: 2026-06-30 19:00 UTC.*
