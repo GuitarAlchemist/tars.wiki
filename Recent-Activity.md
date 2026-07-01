@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-01 12:55:33 -0400 | Stephane Pareilleux | docs: add AFK Live Agent Board state artifacts |
+| 2026-07-01 11:32:14 -0400 | Stephane Pareilleux | docs: document AFK halt marker in README |
+| 2026-07-01 00:32:21 -0400 | Stephane Pareilleux | feat(afk): cost-safe @claude auth + auto-review workflow (#160) |
+| 2026-06-30 20:50:33 -0400 | Stephane Pareilleux | docs: add cost and complexity notes for second-brain patterns (#157) |
+| 2026-06-30 20:19:40 -0400 | Stephane Pareilleux | feat: add human-readable HTML AFK Agent Board dashboard (#155) |
+| 2026-06-30 19:21:26 -0400 | Stephane Pareilleux | feat(agents): Add AFK Live Agent Board state artifacts (#154) |
+| 2026-06-30 19:11:38 -0400 | Stephane Pareilleux | Docs: Evaluate AX for compound engineering (#87) (#153) |
+| 2026-06-30 19:04:49 -0400 | Stephane Pareilleux | docs: map legacy V1 AgenticTraceCapture to AIW artifacts (#141) |
 | 2026-06-30 19:01:01 -0400 | Stephane Pareilleux | feat(afk): add Claude workflow (anthropics/claude-code-action) — completes Jules+Codex+Claude (#150) |
 | 2026-06-30 18:12:34 -0400 | Stephane Pareilleux | feat(afk): multi-agent router — Jules default, Codex/Claude by label (#145) |
 | 2026-06-30 09:55:19 -0400 | Stephane Pareilleux | docs(agents): port Matt Pocock anti-ball-of-mud skill for AFK agents (#146) |
@@ -18,14 +26,6 @@
 | 2026-06-28 02:16:27 -0400 | Stephane Pareilleux | Connect second-brain harness to Streeling research loops (#123) |
 | 2026-06-28 02:16:15 -0400 | Stephane Pareilleux | Design memory-to-action workflow for second-brain findings (#121) |
 | 2026-06-28 02:16:05 -0400 | Stephane Pareilleux | Design research-to-issue factory for agent delegation (#120) |
-| 2026-06-28 02:15:10 -0400 | Stephane Pareilleux | Define AFK cloud-agent backpressure and locking model (#127) |
-| 2026-06-28 02:14:58 -0400 | Stephane Pareilleux | Add cloud-agent PR hygiene and duplicate detection policy (#126) |
-| 2026-06-28 02:14:31 -0400 | Stephane Pareilleux | Add repo-readable cloud-agent skills for AFK delegation (#124) |
-| 2026-06-28 02:02:09 -0400 | Stephane Pareilleux | Define research-driven agent delegation policy (#112) |
-| 2026-06-28 01:53:32 -0400 | Stephane Pareilleux | Define research digest contracts for technology-watch loop (#110) |
-| 2026-06-28 01:53:24 -0400 | Stephane Pareilleux | Define compounding-improvement metrics for second-brain harness (#108) |
-| 2026-06-28 01:03:12 -0400 | Stephane Pareilleux | Document external second-brain patterns for the TARS harness |
-| 2026-06-25 00:22:44 -0400 | Stephane Pareilleux | feat(afk): seed Jules prompt with TARS conventions (#64) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-06-30 23:02 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-01 18:01 UTC.*
