@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-01 15:46:39 -0400 | Stephane Pareilleux | chore: add methodology guard pilot workflow |
+| 2026-07-01 14:36:20 -0400 | Stephane Pareilleux | docs: add teach skill and learning architecture |
 | 2026-07-01 12:55:33 -0400 | Stephane Pareilleux | docs: add AFK Live Agent Board state artifacts |
 | 2026-07-01 11:32:14 -0400 | Stephane Pareilleux | docs: document AFK halt marker in README |
 | 2026-07-01 00:32:21 -0400 | Stephane Pareilleux | feat(afk): cost-safe @claude auth + auto-review workflow (#160) |
@@ -24,8 +26,6 @@
 | 2026-06-28 09:00:31 -0400 | Stephane Pareilleux | Define second-brain memory object contracts and provenance model (#109) |
 | 2026-06-28 02:16:39 -0400 | Stephane Pareilleux | Add governed cloud-agent seam design (#122) |
 | 2026-06-28 02:16:27 -0400 | Stephane Pareilleux | Connect second-brain harness to Streeling research loops (#123) |
-| 2026-06-28 02:16:15 -0400 | Stephane Pareilleux | Design memory-to-action workflow for second-brain findings (#121) |
-| 2026-06-28 02:16:05 -0400 | Stephane Pareilleux | Design research-to-issue factory for agent delegation (#120) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-01 18:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-01 20:53 UTC.*
