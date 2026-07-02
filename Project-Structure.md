@@ -8,6 +8,8 @@
 .claude/commands
 .claude/hooks
 .claude/skills
+.devcontainer
+.sentrux
 .tars
 .tars/achievements
 .tars/agents
@@ -41,8 +43,6 @@
 .tars/shared
 .tars/specifications
 .tars/system
-.tars/tests
-.tars/todos
 ```
 
 ---

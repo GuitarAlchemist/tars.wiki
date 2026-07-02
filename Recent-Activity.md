@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-01 22:42:30 -0400 | Stephane Pareilleux | Merge pull request #183 from GuitarAlchemist/claude/governance-consolidation-s0nzn2 |
+| 2026-07-02 02:36:10 +0000 | Claude | refactor: land the round-2 architecture chain + self-hosting loop (#45 #46 #52 #53) |
+| 2026-07-01 22:32:36 -0400 | Stephane Pareilleux | feat(hooks): local F# verification gate — catch type errors before CI (#33) (#182) |
+| 2026-07-01 22:24:36 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#30) |
+| 2026-07-01 22:24:21 -0400 | Stephane Pareilleux | feat(sentrux): rules.toml — initial architectural constraints (#31) |
+| 2026-07-01 22:06:57 -0400 | Stephane Pareilleux | feat(devcontainer): Codespaces environment — .NET 10, pwsh, gh, node, claude (#181) |
+| 2026-07-01 21:58:15 -0400 | Stephane Pareilleux | feat(afk): wire the Jules PR watchdog workflow (#180) |
+| 2026-07-01 21:56:57 -0400 | Stephane Pareilleux | feat(afk): add Jules PR watchdog for cloud-agent observability (#132) (#179) |
+| 2026-07-01 21:46:17 -0400 | Stephane Pareilleux | feat(afk): wire the skill-injection hook into the Jules lane (#178) |
+| 2026-07-01 21:45:14 -0400 | Stephane Pareilleux | feat(afk): inject declared cloud-agent skills into the Jules prompt path (#177) |
+| 2026-07-01 21:34:11 -0400 | Stephane Pareilleux | feat(afk): temporary API-key fallback for @claude lane + cost-safe review gate (#176) |
+| 2026-07-01 20:59:59 -0400 | Stephane Pareilleux | fix(afk): checkout repo before claude-code-action (#175) |
+| 2026-07-01 19:20:58 -0400 | Stephane Pareilleux | docs(teach): drop deleted triage-reasoning doc from lesson source artifacts (#174) |
+| 2026-07-01 19:19:54 -0400 | Stephane Pareilleux | Add /teach lesson pack for Review Routing, Goodhart Risk, and Verification Horizon (#172) |
+| 2026-07-01 17:47:36 -0400 | Stephane Pareilleux | fix(afk): self-heal jules label + dead-letter sweep in AFK router (ga mirror) (#173) |
+| 2026-07-01 17:45:28 -0400 | Stephane Pareilleux | docs(methodology): mirror agentic-engineering.md (the harness is the work) (#40) |
+| 2026-07-01 17:45:21 -0400 | Stephane Pareilleux | docs: remove premature methodology-guard triage reasoning doc (#171) |
+| 2026-07-01 16:54:02 -0400 | Stephane Pareilleux | docs: add methodology guard triage reasoning draft |
 | 2026-07-01 15:46:39 -0400 | Stephane Pareilleux | chore: add methodology guard pilot workflow |
 | 2026-07-01 14:36:20 -0400 | Stephane Pareilleux | docs: add teach skill and learning architecture |
-| 2026-07-01 12:55:33 -0400 | Stephane Pareilleux | docs: add AFK Live Agent Board state artifacts |
-| 2026-07-01 11:32:14 -0400 | Stephane Pareilleux | docs: document AFK halt marker in README |
-| 2026-07-01 00:32:21 -0400 | Stephane Pareilleux | feat(afk): cost-safe @claude auth + auto-review workflow (#160) |
-| 2026-06-30 20:50:33 -0400 | Stephane Pareilleux | docs: add cost and complexity notes for second-brain patterns (#157) |
-| 2026-06-30 20:19:40 -0400 | Stephane Pareilleux | feat: add human-readable HTML AFK Agent Board dashboard (#155) |
-| 2026-06-30 19:21:26 -0400 | Stephane Pareilleux | feat(agents): Add AFK Live Agent Board state artifacts (#154) |
-| 2026-06-30 19:11:38 -0400 | Stephane Pareilleux | Docs: Evaluate AX for compound engineering (#87) (#153) |
-| 2026-06-30 19:04:49 -0400 | Stephane Pareilleux | docs: map legacy V1 AgenticTraceCapture to AIW artifacts (#141) |
-| 2026-06-30 19:01:01 -0400 | Stephane Pareilleux | feat(afk): add Claude workflow (anthropics/claude-code-action) — completes Jules+Codex+Claude (#150) |
-| 2026-06-30 18:12:34 -0400 | Stephane Pareilleux | feat(afk): multi-agent router — Jules default, Codex/Claude by label (#145) |
-| 2026-06-30 09:55:19 -0400 | Stephane Pareilleux | docs(agents): port Matt Pocock anti-ball-of-mud skill for AFK agents (#146) |
-| 2026-06-30 09:55:16 -0400 | Stephane Pareilleux | ci: fix Demerzel auto-update push race + add self-hosted CI lane (#144) |
-| 2026-06-28 09:01:21 -0400 | Stephane Pareilleux | Design safe second-brain MCP and A2A exposure (#125) |
-| 2026-06-28 09:01:03 -0400 | Stephane Pareilleux | Design replayable harness loop for closure runs and memory updates (#119) |
-| 2026-06-28 09:00:48 -0400 | Stephane Pareilleux | Design source-grounded synthesis and evidence bundle contracts (#113) |
-| 2026-06-28 09:00:31 -0400 | Stephane Pareilleux | Define second-brain memory object contracts and provenance model (#109) |
-| 2026-06-28 02:16:39 -0400 | Stephane Pareilleux | Add governed cloud-agent seam design (#122) |
-| 2026-06-28 02:16:27 -0400 | Stephane Pareilleux | Connect second-brain harness to Streeling research loops (#123) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-01 20:53 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-02 03:30 UTC.*
