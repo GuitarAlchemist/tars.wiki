@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-18 16:43:34 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (16 commits) (#201) |
+| 2026-07-12 20:45:24 -0400 | Stephane Pareilleux | refactor(evolution): IPromotionStore + single-verdict PromotionGate (#42) + governance bump (#199) |
+| 2026-07-04 11:16:36 -0400 | Stephane Pareilleux | Deepen LLM call seam: a Prompt module (builder + executor) (#187) |
+| 2026-07-04 11:15:21 -0400 | Stephane Pareilleux | refactor: close the pattern-selector seam on IPatternSelector (#186) |
+| 2026-07-04 11:14:58 -0400 | Stephane Pareilleux | Port ix capability registry pattern to F# (#185) |
+| 2026-07-04 11:03:47 -0400 | Stephane Pareilleux | docs: design semantic-to-contract pipeline and provide examples (#196) |
+| 2026-07-04 11:03:45 -0400 | Stephane Pareilleux | docs: inventory and classify Markdown documentation debt (#195) |
+| 2026-07-04 11:03:42 -0400 | Stephane Pareilleux | docs: seed V1-to-V2 decision matrix from research docs (#194) |
+| 2026-07-04 11:03:40 -0400 | Stephane Pareilleux | docs: define TARS methodology guard triage reasoning and abstraction triage lesson (#193) |
+| 2026-07-04 11:03:32 -0400 | Stephane Pareilleux | docs: create TARS V1 corpus inventory (#192) |
+| 2026-07-04 11:03:29 -0400 | Stephane Pareilleux | Draft V1 memory VectorStore and DuckDB boundary note (#191) |
+| 2026-07-04 11:03:26 -0400 | Stephane Pareilleux | docs: track AI architectures beyond LLMs for harness relevance (#190) |
+| 2026-07-02 13:48:13 -0400 | Stephane Pareilleux | feat(arch): pin architecture-refinement lane to claude-sonnet-5 (#189) |
+| 2026-07-02 13:14:04 -0400 | Stephane Pareilleux | feat(arch): scheduled architecture-refinement lane (churn-gated, propose-only) (#188) |
+| 2026-07-02 00:01:11 -0400 | Stephane Pareilleux | fix(governance): protect agent-blackbox.policy.json from self-modification (#184) |
 | 2026-07-01 22:42:30 -0400 | Stephane Pareilleux | Merge pull request #183 from GuitarAlchemist/claude/governance-consolidation-s0nzn2 |
 | 2026-07-02 02:36:10 +0000 | Claude | refactor: land the round-2 architecture chain + self-hosting loop (#45 #46 #52 #53) |
 | 2026-07-01 22:32:36 -0400 | Stephane Pareilleux | feat(hooks): local F# verification gate — catch type errors before CI (#33) (#182) |
 | 2026-07-01 22:24:36 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#30) |
 | 2026-07-01 22:24:21 -0400 | Stephane Pareilleux | feat(sentrux): rules.toml — initial architectural constraints (#31) |
-| 2026-07-01 22:06:57 -0400 | Stephane Pareilleux | feat(devcontainer): Codespaces environment — .NET 10, pwsh, gh, node, claude (#181) |
-| 2026-07-01 21:58:15 -0400 | Stephane Pareilleux | feat(afk): wire the Jules PR watchdog workflow (#180) |
-| 2026-07-01 21:56:57 -0400 | Stephane Pareilleux | feat(afk): add Jules PR watchdog for cloud-agent observability (#132) (#179) |
-| 2026-07-01 21:46:17 -0400 | Stephane Pareilleux | feat(afk): wire the skill-injection hook into the Jules lane (#178) |
-| 2026-07-01 21:45:14 -0400 | Stephane Pareilleux | feat(afk): inject declared cloud-agent skills into the Jules prompt path (#177) |
-| 2026-07-01 21:34:11 -0400 | Stephane Pareilleux | feat(afk): temporary API-key fallback for @claude lane + cost-safe review gate (#176) |
-| 2026-07-01 20:59:59 -0400 | Stephane Pareilleux | fix(afk): checkout repo before claude-code-action (#175) |
-| 2026-07-01 19:20:58 -0400 | Stephane Pareilleux | docs(teach): drop deleted triage-reasoning doc from lesson source artifacts (#174) |
-| 2026-07-01 19:19:54 -0400 | Stephane Pareilleux | Add /teach lesson pack for Review Routing, Goodhart Risk, and Verification Horizon (#172) |
-| 2026-07-01 17:47:36 -0400 | Stephane Pareilleux | fix(afk): self-heal jules label + dead-letter sweep in AFK router (ga mirror) (#173) |
-| 2026-07-01 17:45:28 -0400 | Stephane Pareilleux | docs(methodology): mirror agentic-engineering.md (the harness is the work) (#40) |
-| 2026-07-01 17:45:21 -0400 | Stephane Pareilleux | docs: remove premature methodology-guard triage reasoning doc (#171) |
-| 2026-07-01 16:54:02 -0400 | Stephane Pareilleux | docs: add methodology guard triage reasoning draft |
-| 2026-07-01 15:46:39 -0400 | Stephane Pareilleux | chore: add methodology guard pilot workflow |
-| 2026-07-01 14:36:20 -0400 | Stephane Pareilleux | docs: add teach skill and learning architecture |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-02 03:42 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-18 20:43 UTC.*
