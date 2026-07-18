@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-18 18:38:19 -0400 | Stephane Pareilleux | fix ci sweeper required build job (#203) |
 | 2026-07-18 16:43:34 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (16 commits) (#201) |
 | 2026-07-12 20:45:24 -0400 | Stephane Pareilleux | refactor(evolution): IPromotionStore + single-verdict PromotionGate (#42) + governance bump (#199) |
 | 2026-07-04 11:16:36 -0400 | Stephane Pareilleux | Deepen LLM call seam: a Prompt module (builder + executor) (#187) |
@@ -25,7 +26,6 @@
 | 2026-07-02 02:36:10 +0000 | Claude | refactor: land the round-2 architecture chain + self-hosting loop (#45 #46 #52 #53) |
 | 2026-07-01 22:32:36 -0400 | Stephane Pareilleux | feat(hooks): local F# verification gate — catch type errors before CI (#33) (#182) |
 | 2026-07-01 22:24:36 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#30) |
-| 2026-07-01 22:24:21 -0400 | Stephane Pareilleux | feat(sentrux): rules.toml — initial architectural constraints (#31) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-18 21:03 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-18 22:38 UTC.*
