@@ -28,4 +28,4 @@
 | 2026-07-01 22:24:36 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#30) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-20 03:58 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-21 02:46 UTC.*
