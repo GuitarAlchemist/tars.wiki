@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-22 19:38:12 -0400 | Stephane Pareilleux | fix(deps): unblock CI with patched AngleSharp (#206) |
 | 2026-07-18 18:38:19 -0400 | Stephane Pareilleux | fix ci sweeper required build job (#203) |
 | 2026-07-18 16:43:34 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (16 commits) (#201) |
 | 2026-07-12 20:45:24 -0400 | Stephane Pareilleux | refactor(evolution): IPromotionStore + single-verdict PromotionGate (#42) + governance bump (#199) |
@@ -25,7 +26,6 @@
 | 2026-07-01 22:42:30 -0400 | Stephane Pareilleux | Merge pull request #183 from GuitarAlchemist/claude/governance-consolidation-s0nzn2 |
 | 2026-07-02 02:36:10 +0000 | Claude | refactor: land the round-2 architecture chain + self-hosting loop (#45 #46 #52 #53) |
 | 2026-07-01 22:32:36 -0400 | Stephane Pareilleux | feat(hooks): local F# verification gate — catch type errors before CI (#33) (#182) |
-| 2026-07-01 22:24:36 -0400 | Stephane Pareilleux | feat(hooks): periodic mid-session digest + auto /correct + PR rationale capture (#30) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-22 01:28 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-22 23:38 UTC.*
