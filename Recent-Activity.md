@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-30 00:26:07 -0400 | Stephane Pareilleux | fix(harness): set the supported auto-compaction key to 40% (#218) |
+| 2026-07-29 23:39:30 -0400 | Stephane Pareilleux | feat(dsl): rewrite wot.ebnf to the language WotParser accepts, with a conformance harness (#216) |
+| 2026-07-29 22:35:47 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (91 commits) (#209) |
+| 2026-07-29 22:30:32 -0400 | Stephane Pareilleux | ci: make build-selfhosted opt-in so it stops leaving a pending check on every PR (#213) |
 | 2026-07-22 20:11:05 -0400 | Stephane Pareilleux | fix(ci): avoid submodule updater SIGPIPE (#208) |
 | 2026-07-22 19:38:12 -0400 | Stephane Pareilleux | fix(deps): unblock CI with patched AngleSharp (#206) |
 | 2026-07-18 18:38:19 -0400 | Stephane Pareilleux | fix ci sweeper required build job (#203) |
@@ -22,10 +26,6 @@
 | 2026-07-04 11:03:29 -0400 | Stephane Pareilleux | Draft V1 memory VectorStore and DuckDB boundary note (#191) |
 | 2026-07-04 11:03:26 -0400 | Stephane Pareilleux | docs: track AI architectures beyond LLMs for harness relevance (#190) |
 | 2026-07-02 13:48:13 -0400 | Stephane Pareilleux | feat(arch): pin architecture-refinement lane to claude-sonnet-5 (#189) |
-| 2026-07-02 13:14:04 -0400 | Stephane Pareilleux | feat(arch): scheduled architecture-refinement lane (churn-gated, propose-only) (#188) |
-| 2026-07-02 00:01:11 -0400 | Stephane Pareilleux | fix(governance): protect agent-blackbox.policy.json from self-modification (#184) |
-| 2026-07-01 22:42:30 -0400 | Stephane Pareilleux | Merge pull request #183 from GuitarAlchemist/claude/governance-consolidation-s0nzn2 |
-| 2026-07-02 02:36:10 +0000 | Claude | refactor: land the round-2 architecture chain + self-hosting loop (#45 #46 #52 #53) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-30 01:31 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-30 12:54 UTC.*
