@@ -28,4 +28,4 @@
 | 2026-07-02 13:48:13 -0400 | Stephane Pareilleux | feat(arch): pin architecture-refinement lane to claude-sonnet-5 (#189) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-30 13:09 UTC.*
+*Auto-generated from git history. Last synced: 2026-07-30 23:56 UTC.*
