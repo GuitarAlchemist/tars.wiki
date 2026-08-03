@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-07-31 09:02:42 -0400 | Stephane Pareilleux | chore(governance): sync demerzel submodule to master (#215) |
 | 2026-07-30 00:26:07 -0400 | Stephane Pareilleux | fix(harness): set the supported auto-compaction key to 40% (#218) |
 | 2026-07-29 23:39:30 -0400 | Stephane Pareilleux | feat(dsl): rewrite wot.ebnf to the language WotParser accepts, with a conformance harness (#216) |
 | 2026-07-29 22:35:47 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (91 commits) (#209) |
@@ -25,7 +26,6 @@
 | 2026-07-04 11:03:32 -0400 | Stephane Pareilleux | docs: create TARS V1 corpus inventory (#192) |
 | 2026-07-04 11:03:29 -0400 | Stephane Pareilleux | Draft V1 memory VectorStore and DuckDB boundary note (#191) |
 | 2026-07-04 11:03:26 -0400 | Stephane Pareilleux | docs: track AI architectures beyond LLMs for harness relevance (#190) |
-| 2026-07-02 13:48:13 -0400 | Stephane Pareilleux | feat(arch): pin architecture-refinement lane to claude-sonnet-5 (#189) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-07-31 12:26 UTC.*
+*Auto-generated from git history. Last synced: 2026-08-03 04:46 UTC.*
