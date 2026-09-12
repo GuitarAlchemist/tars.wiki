@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-12 13:50:34 -0400 | Stephane Pareilleux | Merge pull request #219 from GuitarAlchemist/chore/drop-anthropic-key-fallback |
+| 2026-09-12 11:38:09 -0400 | Stephane Pareilleux | Merge pull request #232 from GuitarAlchemist/cortex-evolution-seam-gaps-9699879404800848688 |
+| 2026-09-12 11:35:18 -0400 | GuitarAlchemist | merge: bring #232 up to date with main |
+| 2026-09-12 11:29:12 -0400 | Stephane Pareilleux | Merge pull request #236 from GuitarAlchemist/untangle-ledger-storage-17344364847182702177 |
+| 2026-09-12 11:26:30 -0400 | GuitarAlchemist | merge: bring #236 up to date with main, reconciling with #233 |
+| 2026-09-12 11:15:06 -0400 | Stephane Pareilleux | Merge pull request #233 from GuitarAlchemist/cortex-evolution-refine-12064732257356939770 |
+| 2026-09-12 11:14:59 -0400 | Stephane Pareilleux | Merge pull request #238 from GuitarAlchemist/jules-1183020563305497841-b0b1cfb3 |
+| 2026-09-12 11:14:51 -0400 | Stephane Pareilleux | Merge pull request #237 from GuitarAlchemist/arch-refinement/cortex-evolution-orphaned-adapters-3382984801176808477 |
+| 2026-09-12 11:14:24 -0400 | Stephane Pareilleux | Merge pull request #239 from GuitarAlchemist/cortex-verification-placeholders-and-orphaned-loops-12482827775676586965 |
+| 2026-09-12 11:14:17 -0400 | Stephane Pareilleux | Merge pull request #234 from GuitarAlchemist/tars-v2-grammar-compatibility-12758894827563215301 |
+| 2026-09-12 11:14:09 -0400 | Stephane Pareilleux | Merge pull request #231 from GuitarAlchemist/jules-5741676607076158650-5e9a2534 |
+| 2026-09-12 11:14:02 -0400 | Stephane Pareilleux | Merge pull request #230 from GuitarAlchemist/tars-ix-runtime-boundary-and-contracts-4376312904672594885 |
 | 2026-09-12 10:45:39 -0400 | Stephane Pareilleux | Merge pull request #207 from GuitarAlchemist/refactor/reason-feedback-seam |
 | 2026-09-12 10:18:49 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into refactor/reason-feedback-seam |
 | 2026-08-09 02:01:22 -0400 | Stephane Pareilleux | Fix WotParser Silent Drops and EBNF Grammar Gaps (#235) |
 | 2026-08-08 23:07:32 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (16 commits) (#221) |
-| 2026-07-31 09:02:42 -0400 | Stephane Pareilleux | chore(governance): sync demerzel submodule to master (#215) |
-| 2026-07-31 08:36:51 -0400 | GuitarAlchemist | build: stop the tars MCP server locking its own build output |
-| 2026-07-31 08:24:13 -0400 | GuitarAlchemist | fix(llm): carry stop/seed through streaming, stop truncating seeds |
-| 2026-07-30 23:29:07 -0400 | GuitarAlchemist | test(llm): close the gaps mutation testing found, fix a backwards comment |
-| 2026-07-30 23:16:51 -0400 | GuitarAlchemist | docs(solutions): correct the blast-radius claim; note the inert tool pipeline |
-| 2026-07-30 23:16:25 -0400 | GuitarAlchemist | fix(llm): close the format round-trip holes found in review |
-| 2026-07-30 21:35:52 -0400 | GuitarAlchemist | docs(solutions): record the M.E.AI ChatResponseFormat identity trap |
-| 2026-07-30 21:35:16 -0400 | GuitarAlchemist | fix(llm): stop dropping constrained decoding on the MAF adapter path |
-| 2026-07-30 20:30:42 -0400 | GuitarAlchemist | fix(evolution): derive pattern identity from the name instead of a random Guid |
-| 2026-07-30 20:16:57 -0400 | GuitarAlchemist | test(governance): pin the Article 4 boundary in the promotion pipeline |
-| 2026-07-30 19:59:46 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into refactor/reason-feedback-seam |
-| 2026-07-30 00:26:07 -0400 | Stephane Pareilleux | fix(harness): set the supported auto-compaction key to 40% (#218) |
-| 2026-07-30 00:04:20 -0400 | GuitarAlchemist | fix(llm): scope the downgrade sink, stop double-warning, send a schema once |
-| 2026-07-29 23:39:30 -0400 | Stephane Pareilleux | feat(dsl): rewrite wot.ebnf to the language WotParser accepts, with a conformance harness (#216) |
-| 2026-07-29 22:38:29 -0400 | GuitarAlchemist | chore(governance): re-sync submodule to main after #209 |
-| 2026-07-29 22:35:47 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (91 commits) (#209) |
+| 2026-08-08 21:19:25 +0000 | google-labs-jules[bot] | refactor: untangle ledger storage into IBeliefLog, IEvidenceStore, and IPlanStore roles |
+| 2026-08-08 20:36:10 +0000 | google-labs-jules[bot] | Refactor IPromotionStore persistence and stabilize test timings |
+| 2026-08-08 20:31:59 +0000 | google-labs-jules[bot] | Refine Cortex verification and close grammar distillation loop |
+| 2026-08-08 20:31:50 +0000 | google-labs-jules[bot] | Unify pattern compilation and LLM-JSON response parsing seams |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-12 15:04 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-12 17:51 UTC.*
