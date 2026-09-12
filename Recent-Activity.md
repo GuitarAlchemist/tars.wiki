@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-12 10:45:39 -0400 | Stephane Pareilleux | Merge pull request #207 from GuitarAlchemist/refactor/reason-feedback-seam |
+| 2026-09-12 10:18:49 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into refactor/reason-feedback-seam |
+| 2026-08-09 02:01:22 -0400 | Stephane Pareilleux | Fix WotParser Silent Drops and EBNF Grammar Gaps (#235) |
+| 2026-08-08 23:07:32 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (16 commits) (#221) |
 | 2026-07-31 09:02:42 -0400 | Stephane Pareilleux | chore(governance): sync demerzel submodule to master (#215) |
+| 2026-07-31 08:36:51 -0400 | GuitarAlchemist | build: stop the tars MCP server locking its own build output |
+| 2026-07-31 08:24:13 -0400 | GuitarAlchemist | fix(llm): carry stop/seed through streaming, stop truncating seeds |
+| 2026-07-30 23:29:07 -0400 | GuitarAlchemist | test(llm): close the gaps mutation testing found, fix a backwards comment |
+| 2026-07-30 23:16:51 -0400 | GuitarAlchemist | docs(solutions): correct the blast-radius claim; note the inert tool pipeline |
+| 2026-07-30 23:16:25 -0400 | GuitarAlchemist | fix(llm): close the format round-trip holes found in review |
+| 2026-07-30 21:35:52 -0400 | GuitarAlchemist | docs(solutions): record the M.E.AI ChatResponseFormat identity trap |
+| 2026-07-30 21:35:16 -0400 | GuitarAlchemist | fix(llm): stop dropping constrained decoding on the MAF adapter path |
+| 2026-07-30 20:30:42 -0400 | GuitarAlchemist | fix(evolution): derive pattern identity from the name instead of a random Guid |
+| 2026-07-30 20:16:57 -0400 | GuitarAlchemist | test(governance): pin the Article 4 boundary in the promotion pipeline |
+| 2026-07-30 19:59:46 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into refactor/reason-feedback-seam |
 | 2026-07-30 00:26:07 -0400 | Stephane Pareilleux | fix(harness): set the supported auto-compaction key to 40% (#218) |
+| 2026-07-30 00:04:20 -0400 | GuitarAlchemist | fix(llm): scope the downgrade sink, stop double-warning, send a schema once |
 | 2026-07-29 23:39:30 -0400 | Stephane Pareilleux | feat(dsl): rewrite wot.ebnf to the language WotParser accepts, with a conformance harness (#216) |
+| 2026-07-29 22:38:29 -0400 | GuitarAlchemist | chore(governance): re-sync submodule to main after #209 |
 | 2026-07-29 22:35:47 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (91 commits) (#209) |
-| 2026-07-29 22:30:32 -0400 | Stephane Pareilleux | ci: make build-selfhosted opt-in so it stops leaving a pending check on every PR (#213) |
-| 2026-07-22 20:11:05 -0400 | Stephane Pareilleux | fix(ci): avoid submodule updater SIGPIPE (#208) |
-| 2026-07-22 19:38:12 -0400 | Stephane Pareilleux | fix(deps): unblock CI with patched AngleSharp (#206) |
-| 2026-07-18 18:38:19 -0400 | Stephane Pareilleux | fix ci sweeper required build job (#203) |
-| 2026-07-18 16:43:34 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (16 commits) (#201) |
-| 2026-07-12 20:45:24 -0400 | Stephane Pareilleux | refactor(evolution): IPromotionStore + single-verdict PromotionGate (#42) + governance bump (#199) |
-| 2026-07-04 11:16:36 -0400 | Stephane Pareilleux | Deepen LLM call seam: a Prompt module (builder + executor) (#187) |
-| 2026-07-04 11:15:21 -0400 | Stephane Pareilleux | refactor: close the pattern-selector seam on IPatternSelector (#186) |
-| 2026-07-04 11:14:58 -0400 | Stephane Pareilleux | Port ix capability registry pattern to F# (#185) |
-| 2026-07-04 11:03:47 -0400 | Stephane Pareilleux | docs: design semantic-to-contract pipeline and provide examples (#196) |
-| 2026-07-04 11:03:45 -0400 | Stephane Pareilleux | docs: inventory and classify Markdown documentation debt (#195) |
-| 2026-07-04 11:03:42 -0400 | Stephane Pareilleux | docs: seed V1-to-V2 decision matrix from research docs (#194) |
-| 2026-07-04 11:03:40 -0400 | Stephane Pareilleux | docs: define TARS methodology guard triage reasoning and abstraction triage lesson (#193) |
-| 2026-07-04 11:03:32 -0400 | Stephane Pareilleux | docs: create TARS V1 corpus inventory (#192) |
-| 2026-07-04 11:03:29 -0400 | Stephane Pareilleux | Draft V1 memory VectorStore and DuckDB boundary note (#191) |
-| 2026-07-04 11:03:26 -0400 | Stephane Pareilleux | docs: track AI architectures beyond LLMs for harness relevance (#190) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-08-03 05:04 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-12 14:52 UTC.*
