@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-13 15:42:35 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-13 11:21:27 -0400 | Stephane Pareilleux | Merge pull request #257 from GuitarAlchemist/fix/224-retire-refactor-chain |
 | 2026-09-13 10:58:52 -0400 | GuitarAlchemist | chore: retire the never-built refactor canonical-task chain |
 | 2026-09-13 10:45:00 -0400 | Stephane Pareilleux | Merge pull request #256 from GuitarAlchemist/fix/224-delete-dead-files |
@@ -25,7 +26,6 @@
 | 2026-09-12 11:26:30 -0400 | GuitarAlchemist | merge: bring #236 up to date with main, reconciling with #233 |
 | 2026-09-12 11:15:06 -0400 | Stephane Pareilleux | Merge pull request #233 from GuitarAlchemist/cortex-evolution-refine-12064732257356939770 |
 | 2026-09-12 11:14:59 -0400 | Stephane Pareilleux | Merge pull request #238 from GuitarAlchemist/jules-1183020563305497841-b0b1cfb3 |
-| 2026-09-12 11:14:51 -0400 | Stephane Pareilleux | Merge pull request #237 from GuitarAlchemist/arch-refinement/cortex-evolution-orphaned-adapters-3382984801176808477 |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 15:42 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-13 15:56 UTC.*
