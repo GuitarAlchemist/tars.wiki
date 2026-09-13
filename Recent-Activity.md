@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-13 13:25:21 -0400 | Stephane Pareilleux | Merge pull request #267 from GuitarAlchemist/fix/224-delete-dead-cortex-files |
+| 2026-09-13 13:22:08 -0400 | GuitarAlchemist | chore: delete 11 never-built Cortex files and their never-built test (#224) |
+| 2026-09-13 13:19:38 -0400 | Stephane Pareilleux | Merge pull request #266 from GuitarAlchemist/fix/226-remove-orphan-cortex-modules |
+| 2026-09-13 17:16:07 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-09-13 13:16:01 -0400 | GuitarAlchemist | chore: delete four Cortex modules that no production code reaches (#226) |
 | 2026-09-13 13:12:16 -0400 | Stephane Pareilleux | Merge pull request #264 from GuitarAlchemist/fix/224-rdf-and-test-triage |
 | 2026-09-13 12:58:45 -0400 | GuitarAlchemist | test: restore 14 never-built test files, delete 4 dead ones and the unwired RDF commands |
 | 2026-09-13 16:39:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -21,11 +26,6 @@
 | 2026-09-13 14:19:12 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-12 20:24:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-12 14:30:47 -0400 | GuitarAlchemist | test: fail the build when an F# file silently drops out of its project |
-| 2026-09-12 13:55:04 -0400 | Stephane Pareilleux | Merge pull request #240 from GuitarAlchemist/chore/update-demerzel-a40386e-31300291558 |
-| 2026-09-12 13:52:17 -0400 | GuitarAlchemist | chore(governance): bump demerzel to current tip instead of the stale target |
-| 2026-09-12 13:51:55 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into pr-240 |
-| 2026-09-12 13:50:34 -0400 | Stephane Pareilleux | Merge pull request #219 from GuitarAlchemist/chore/drop-anthropic-key-fallback |
-| 2026-09-12 11:38:09 -0400 | Stephane Pareilleux | Merge pull request #232 from GuitarAlchemist/cortex-evolution-seam-gaps-9699879404800848688 |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 17:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-13 17:29 UTC.*
