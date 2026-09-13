@@ -6,7 +6,15 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-13 11:21:27 -0400 | Stephane Pareilleux | Merge pull request #257 from GuitarAlchemist/fix/224-retire-refactor-chain |
+| 2026-09-13 10:58:52 -0400 | GuitarAlchemist | chore: retire the never-built refactor canonical-task chain |
+| 2026-09-13 10:45:00 -0400 | Stephane Pareilleux | Merge pull request #256 from GuitarAlchemist/fix/224-delete-dead-files |
+| 2026-09-13 10:41:00 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into fix/224-delete-dead-files |
+| 2026-09-13 10:38:24 -0400 | Stephane Pareilleux | Merge pull request #255 from GuitarAlchemist/fix/224-compile-list-drift-guard |
+| 2026-09-13 10:28:17 -0400 | GuitarAlchemist | chore: delete six never-compiled files that nothing depends on |
+| 2026-09-13 14:19:12 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-12 20:24:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-12 14:30:47 -0400 | GuitarAlchemist | test: fail the build when an F# file silently drops out of its project |
 | 2026-09-12 13:55:04 -0400 | Stephane Pareilleux | Merge pull request #240 from GuitarAlchemist/chore/update-demerzel-a40386e-31300291558 |
 | 2026-09-12 13:52:17 -0400 | GuitarAlchemist | chore(governance): bump demerzel to current tip instead of the stale target |
 | 2026-09-12 13:51:55 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into pr-240 |
@@ -18,14 +26,6 @@
 | 2026-09-12 11:15:06 -0400 | Stephane Pareilleux | Merge pull request #233 from GuitarAlchemist/cortex-evolution-refine-12064732257356939770 |
 | 2026-09-12 11:14:59 -0400 | Stephane Pareilleux | Merge pull request #238 from GuitarAlchemist/jules-1183020563305497841-b0b1cfb3 |
 | 2026-09-12 11:14:51 -0400 | Stephane Pareilleux | Merge pull request #237 from GuitarAlchemist/arch-refinement/cortex-evolution-orphaned-adapters-3382984801176808477 |
-| 2026-09-12 11:14:24 -0400 | Stephane Pareilleux | Merge pull request #239 from GuitarAlchemist/cortex-verification-placeholders-and-orphaned-loops-12482827775676586965 |
-| 2026-09-12 11:14:17 -0400 | Stephane Pareilleux | Merge pull request #234 from GuitarAlchemist/tars-v2-grammar-compatibility-12758894827563215301 |
-| 2026-09-12 11:14:09 -0400 | Stephane Pareilleux | Merge pull request #231 from GuitarAlchemist/jules-5741676607076158650-5e9a2534 |
-| 2026-09-12 11:14:02 -0400 | Stephane Pareilleux | Merge pull request #230 from GuitarAlchemist/tars-ix-runtime-boundary-and-contracts-4376312904672594885 |
-| 2026-09-12 10:45:39 -0400 | Stephane Pareilleux | Merge pull request #207 from GuitarAlchemist/refactor/reason-feedback-seam |
-| 2026-09-12 10:18:49 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into refactor/reason-feedback-seam |
-| 2026-08-09 07:04:07 +0000 | demerzel-bot | chore: update Demerzel submodule (51 commits) |
-| 2026-08-09 02:01:22 -0400 | Stephane Pareilleux | Fix WotParser Silent Drops and EBNF Grammar Gaps (#235) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 14:19 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-13 15:42 UTC.*
