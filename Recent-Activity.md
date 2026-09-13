@@ -6,6 +6,13 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-13 18:39:32 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
+| 2026-09-13 14:02:03 -0400 | Stephane Pareilleux | Merge pull request #269 from GuitarAlchemist/fix/router-tests-flaky-delay |
+| 2026-09-13 13:58:26 -0400 | GuitarAlchemist | test: restore the correct phase-1 route in RouterTests |
+| 2026-09-13 13:53:31 -0400 | GuitarAlchemist | test: wait for delivery signals instead of fixed sleeps in RouterTests |
+| 2026-09-13 13:43:48 -0400 | Stephane Pareilleux | Merge pull request #268 from GuitarAlchemist/fix/224-finish-burn-down |
+| 2026-09-13 13:37:29 -0400 | GuitarAlchemist | chore: delete the last 21 never-built files; the #224 allowlist is empty |
+| 2026-09-13 17:29:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-13 13:25:21 -0400 | Stephane Pareilleux | Merge pull request #267 from GuitarAlchemist/fix/224-delete-dead-cortex-files |
 | 2026-09-13 13:22:08 -0400 | GuitarAlchemist | chore: delete 11 never-built Cortex files and their never-built test (#224) |
 | 2026-09-13 13:19:38 -0400 | Stephane Pareilleux | Merge pull request #266 from GuitarAlchemist/fix/226-remove-orphan-cortex-modules |
@@ -19,13 +26,6 @@
 | 2026-09-13 15:42:35 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-13 11:21:27 -0400 | Stephane Pareilleux | Merge pull request #257 from GuitarAlchemist/fix/224-retire-refactor-chain |
 | 2026-09-13 10:58:52 -0400 | GuitarAlchemist | chore: retire the never-built refactor canonical-task chain |
-| 2026-09-13 10:45:00 -0400 | Stephane Pareilleux | Merge pull request #256 from GuitarAlchemist/fix/224-delete-dead-files |
-| 2026-09-13 10:41:00 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into fix/224-delete-dead-files |
-| 2026-09-13 10:38:24 -0400 | Stephane Pareilleux | Merge pull request #255 from GuitarAlchemist/fix/224-compile-list-drift-guard |
-| 2026-09-13 10:28:17 -0400 | GuitarAlchemist | chore: delete six never-compiled files that nothing depends on |
-| 2026-09-13 14:19:12 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-12 20:24:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-12 14:30:47 -0400 | GuitarAlchemist | test: fail the build when an F# file silently drops out of its project |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 17:29 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-13 18:54 UTC.*
