@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-12 20:24:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-12 13:55:04 -0400 | Stephane Pareilleux | Merge pull request #240 from GuitarAlchemist/chore/update-demerzel-a40386e-31300291558 |
+| 2026-09-12 13:52:17 -0400 | GuitarAlchemist | chore(governance): bump demerzel to current tip instead of the stale target |
+| 2026-09-12 13:51:55 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into pr-240 |
 | 2026-09-12 13:50:34 -0400 | Stephane Pareilleux | Merge pull request #219 from GuitarAlchemist/chore/drop-anthropic-key-fallback |
 | 2026-09-12 11:38:09 -0400 | Stephane Pareilleux | Merge pull request #232 from GuitarAlchemist/cortex-evolution-seam-gaps-9699879404800848688 |
 | 2026-09-12 11:35:18 -0400 | GuitarAlchemist | merge: bring #232 up to date with main |
@@ -20,12 +24,8 @@
 | 2026-09-12 11:14:02 -0400 | Stephane Pareilleux | Merge pull request #230 from GuitarAlchemist/tars-ix-runtime-boundary-and-contracts-4376312904672594885 |
 | 2026-09-12 10:45:39 -0400 | Stephane Pareilleux | Merge pull request #207 from GuitarAlchemist/refactor/reason-feedback-seam |
 | 2026-09-12 10:18:49 -0400 | GuitarAlchemist | Merge remote-tracking branch 'origin/main' into refactor/reason-feedback-seam |
+| 2026-08-09 07:04:07 +0000 | demerzel-bot | chore: update Demerzel submodule (51 commits) |
 | 2026-08-09 02:01:22 -0400 | Stephane Pareilleux | Fix WotParser Silent Drops and EBNF Grammar Gaps (#235) |
-| 2026-08-08 23:07:32 -0400 | Stephane Pareilleux | chore: update Demerzel submodule (16 commits) (#221) |
-| 2026-08-08 21:19:25 +0000 | google-labs-jules[bot] | refactor: untangle ledger storage into IBeliefLog, IEvidenceStore, and IPlanStore roles |
-| 2026-08-08 20:36:10 +0000 | google-labs-jules[bot] | Refactor IPromotionStore persistence and stabilize test timings |
-| 2026-08-08 20:31:59 +0000 | google-labs-jules[bot] | Refine Cortex verification and close grammar distillation loop |
-| 2026-08-08 20:31:50 +0000 | google-labs-jules[bot] | Unify pattern compilation and LLM-JSON response parsing seams |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-12 17:51 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-13 14:18 UTC.*
