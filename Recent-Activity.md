@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-14 03:19:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-13 22:29:52 -0400 | Stephane Pareilleux | Merge pull request #279 from GuitarAlchemist/refactor/225-drop-dead-wot-models |
 | 2026-09-13 22:26:48 -0400 | GuitarAlchemist | refactor: delete the dead WoTNode/RouterDecision copies in Patterns.fs |
 | 2026-09-13 22:16:29 -0400 | Stephane Pareilleux | Merge pull request #278 from GuitarAlchemist/refactor/243-one-cognitive-mode |
@@ -25,7 +26,6 @@
 | 2026-09-13 20:58:51 -0400 | Stephane Pareilleux | Merge pull request #270 from GuitarAlchemist/fix/262-constitution-template-loader |
 | 2026-09-13 23:47:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-13 15:22:14 -0400 | GuitarAlchemist | fix: reject templates missing a contract list instead of loading permissive |
-| 2026-09-13 15:15:56 -0400 | GuitarAlchemist | fix: synthesize WoT's final answer even from a single surviving thought |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-14 03:19 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-14 03:26 UTC.*
