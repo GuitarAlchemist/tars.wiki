@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-09-13 18:39:32 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
-| 2026-09-13 14:02:03 -0400 | Stephane Pareilleux | Merge pull request #269 from GuitarAlchemist/fix/router-tests-flaky-delay |
-| 2026-09-13 13:58:26 -0400 | GuitarAlchemist | test: restore the correct phase-1 route in RouterTests |
-| 2026-09-13 13:53:31 -0400 | GuitarAlchemist | test: wait for delivery signals instead of fixed sleeps in RouterTests |
-| 2026-09-13 13:43:48 -0400 | Stephane Pareilleux | Merge pull request #268 from GuitarAlchemist/fix/224-finish-burn-down |
-| 2026-09-13 13:37:29 -0400 | GuitarAlchemist | chore: delete the last 21 never-built files; the #224 allowlist is empty |
-| 2026-09-13 17:29:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-13 13:25:21 -0400 | Stephane Pareilleux | Merge pull request #267 from GuitarAlchemist/fix/224-delete-dead-cortex-files |
-| 2026-09-13 13:22:08 -0400 | GuitarAlchemist | chore: delete 11 never-built Cortex files and their never-built test (#224) |
-| 2026-09-13 13:19:38 -0400 | Stephane Pareilleux | Merge pull request #266 from GuitarAlchemist/fix/226-remove-orphan-cortex-modules |
-| 2026-09-13 17:16:07 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-13 13:16:01 -0400 | GuitarAlchemist | chore: delete four Cortex modules that no production code reaches (#226) |
-| 2026-09-13 13:12:16 -0400 | Stephane Pareilleux | Merge pull request #264 from GuitarAlchemist/fix/224-rdf-and-test-triage |
-| 2026-09-13 12:58:45 -0400 | GuitarAlchemist | test: restore 14 never-built test files, delete 4 dead ones and the unwired RDF commands |
-| 2026-09-13 16:39:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-13 16:20:47 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-13 15:56:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-13 15:42:35 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-13 11:21:27 -0400 | Stephane Pareilleux | Merge pull request #257 from GuitarAlchemist/fix/224-retire-refactor-chain |
-| 2026-09-13 10:58:52 -0400 | GuitarAlchemist | chore: retire the never-built refactor canonical-task chain |
+| 2026-09-13 22:29:52 -0400 | Stephane Pareilleux | Merge pull request #279 from GuitarAlchemist/refactor/225-drop-dead-wot-models |
+| 2026-09-13 22:26:48 -0400 | GuitarAlchemist | refactor: delete the dead WoTNode/RouterDecision copies in Patterns.fs |
+| 2026-09-13 22:16:29 -0400 | Stephane Pareilleux | Merge pull request #278 from GuitarAlchemist/refactor/243-one-cognitive-mode |
+| 2026-09-13 22:09:54 -0400 | GuitarAlchemist | refactor: one CognitiveMode type and decision rule |
+| 2026-09-13 22:08:50 -0400 | Stephane Pareilleux | Merge pull request #277 from GuitarAlchemist/refactor/249-graph-symbolic-reflector |
+| 2026-09-13 21:51:27 -0400 | Stephane Pareilleux | Merge pull request #276 from GuitarAlchemist/refactor/243-rename-cortex-selfimprovement |
+| 2026-09-13 21:51:24 -0400 | Stephane Pareilleux | Merge pull request #275 from GuitarAlchemist/refactor/242-drop-chroma-plan-storage |
+| 2026-09-13 21:50:53 -0400 | GuitarAlchemist | refactor: rename the SPARQL reflector to GraphSymbolicReflector |
+| 2026-09-13 21:41:51 -0400 | GuitarAlchemist | refactor: rename Tars.Cortex.SelfImprovement to EpistemicLearning |
+| 2026-09-13 21:31:09 -0400 | Stephane Pareilleux | Merge pull request #274 from GuitarAlchemist/refactor/242-one-cosine-similarity |
+| 2026-09-13 21:31:04 -0400 | Stephane Pareilleux | Merge pull request #273 from GuitarAlchemist/refactor/254-machinbridge-pipeline-seam |
+| 2026-09-13 21:30:59 -0400 | Stephane Pareilleux | Merge pull request #271 from GuitarAlchemist/fix/263-wot-final-synthesis |
+| 2026-09-13 21:29:54 -0400 | GuitarAlchemist | refactor: delete ChromaPlanStorage, the unused second Chroma client |
+| 2026-09-13 21:18:08 -0400 | GuitarAlchemist | refactor: one cosine similarity implementation for all vector stores |
+| 2026-09-13 21:06:47 -0400 | GuitarAlchemist | refactor: route GrammarMeshBridge's ix pipeline calls through MachinBridge |
+| 2026-09-14 00:58:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-13 20:58:51 -0400 | Stephane Pareilleux | Merge pull request #270 from GuitarAlchemist/fix/262-constitution-template-loader |
+| 2026-09-13 23:47:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-13 15:22:14 -0400 | GuitarAlchemist | fix: reject templates missing a contract list instead of loading permissive |
+| 2026-09-13 15:15:56 -0400 | GuitarAlchemist | fix: synthesize WoT's final answer even from a single surviving thought |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-13 18:54 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-14 03:19 UTC.*
