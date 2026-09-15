@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-14 21:41:39 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-09-14 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-14 03:26:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-14 03:19:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-13 22:29:52 -0400 | Stephane Pareilleux | Merge pull request #279 from GuitarAlchemist/refactor/225-drop-dead-wot-models |
@@ -24,8 +26,6 @@
 | 2026-09-13 21:18:08 -0400 | GuitarAlchemist | refactor: one cosine similarity implementation for all vector stores |
 | 2026-09-13 21:06:47 -0400 | GuitarAlchemist | refactor: route GrammarMeshBridge's ix pipeline calls through MachinBridge |
 | 2026-09-14 00:58:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-13 20:58:51 -0400 | Stephane Pareilleux | Merge pull request #270 from GuitarAlchemist/fix/262-constitution-template-loader |
-| 2026-09-13 23:47:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-14 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-15 03:59 UTC.*
