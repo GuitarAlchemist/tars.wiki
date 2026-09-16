@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-16 08:56:20 -0400 | Stephane Pareilleux | Merge pull request #285 from GuitarAlchemist/fix/247-seeder-store-seam |
+| 2026-09-16 08:52:53 -0400 | GuitarAlchemist | fix: stop GaPatternSeeder's test writing to the real promotion store |
+| 2026-09-16 08:47:21 -0400 | Stephane Pareilleux | Merge pull request #283 from GuitarAlchemist/fix/265-promotion-index-roundtrip |
+| 2026-09-16 08:44:00 -0400 | GuitarAlchemist | test: pin the promotion index handoff between Evolution and Cortex |
+| 2026-09-16 12:16:54 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-15 21:06:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-15 16:41:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-15 12:19:41 -0400 | Stephane Pareilleux | Merge pull request #282 from GuitarAlchemist/fix/272-permission-globs |
@@ -21,11 +26,6 @@
 | 2026-09-13 22:26:48 -0400 | GuitarAlchemist | refactor: delete the dead WoTNode/RouterDecision copies in Patterns.fs |
 | 2026-09-13 22:16:29 -0400 | Stephane Pareilleux | Merge pull request #278 from GuitarAlchemist/refactor/243-one-cognitive-mode |
 | 2026-09-13 22:09:54 -0400 | GuitarAlchemist | refactor: one CognitiveMode type and decision rule |
-| 2026-09-13 22:08:50 -0400 | Stephane Pareilleux | Merge pull request #277 from GuitarAlchemist/refactor/249-graph-symbolic-reflector |
-| 2026-09-13 21:51:27 -0400 | Stephane Pareilleux | Merge pull request #276 from GuitarAlchemist/refactor/243-rename-cortex-selfimprovement |
-| 2026-09-13 21:51:24 -0400 | Stephane Pareilleux | Merge pull request #275 from GuitarAlchemist/refactor/242-drop-chroma-plan-storage |
-| 2026-09-13 21:50:53 -0400 | GuitarAlchemist | refactor: rename the SPARQL reflector to GraphSymbolicReflector |
-| 2026-09-13 21:41:51 -0400 | GuitarAlchemist | refactor: rename Tars.Cortex.SelfImprovement to EpistemicLearning |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-16 12:16 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-16 13:01 UTC.*
