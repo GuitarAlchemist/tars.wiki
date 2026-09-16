@@ -6,6 +6,12 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-15 21:06:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-15 16:41:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-15 12:19:41 -0400 | Stephane Pareilleux | Merge pull request #282 from GuitarAlchemist/fix/272-permission-globs |
+| 2026-09-15 12:15:26 -0400 | GuitarAlchemist | fix: a path with a .. segment never matches a permission prefix |
+| 2026-09-15 12:01:55 -0400 | GuitarAlchemist | fix: match glob permission patterns and normalize path separators |
+| 2026-09-15 13:00:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-15 03:59:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-14 21:41:39 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-14 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -20,12 +26,6 @@
 | 2026-09-13 21:51:24 -0400 | Stephane Pareilleux | Merge pull request #275 from GuitarAlchemist/refactor/242-drop-chroma-plan-storage |
 | 2026-09-13 21:50:53 -0400 | GuitarAlchemist | refactor: rename the SPARQL reflector to GraphSymbolicReflector |
 | 2026-09-13 21:41:51 -0400 | GuitarAlchemist | refactor: rename Tars.Cortex.SelfImprovement to EpistemicLearning |
-| 2026-09-13 21:31:09 -0400 | Stephane Pareilleux | Merge pull request #274 from GuitarAlchemist/refactor/242-one-cosine-similarity |
-| 2026-09-13 21:31:04 -0400 | Stephane Pareilleux | Merge pull request #273 from GuitarAlchemist/refactor/254-machinbridge-pipeline-seam |
-| 2026-09-13 21:30:59 -0400 | Stephane Pareilleux | Merge pull request #271 from GuitarAlchemist/fix/263-wot-final-synthesis |
-| 2026-09-13 21:29:54 -0400 | GuitarAlchemist | refactor: delete ChromaPlanStorage, the unused second Chroma client |
-| 2026-09-13 21:18:08 -0400 | GuitarAlchemist | refactor: one cosine similarity implementation for all vector stores |
-| 2026-09-13 21:06:47 -0400 | GuitarAlchemist | refactor: route GrammarMeshBridge's ix pipeline calls through MachinBridge |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-15 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-16 12:16 UTC.*
