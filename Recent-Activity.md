@@ -6,6 +6,18 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-17 19:16:53 -0400 | Stephane Pareilleux | Merge pull request #308 from GuitarAlchemist/fix/241-codebase-index |
+| 2026-09-17 19:13:27 -0400 | GuitarAlchemist | fix: give the codebase search tools an index that exists |
+| 2026-09-17 18:57:48 -0400 | Stephane Pareilleux | Merge pull request #306 from GuitarAlchemist/fix/252-maf-tools-claim |
+| 2026-09-17 18:54:27 -0400 | GuitarAlchemist | fix: stop agent run claiming it adapted tools it never used |
+| 2026-09-17 18:45:55 -0400 | Stephane Pareilleux | Merge pull request #304 from GuitarAlchemist/fix/248-diode-and-entity-extractor |
+| 2026-09-17 18:41:59 -0400 | GuitarAlchemist | fix: make the Diode combinator actually prevent cycles, drop EntityExtractor |
+| 2026-09-17 18:34:11 -0400 | Stephane Pareilleux | Merge pull request #303 from GuitarAlchemist/refactor/250-drop-memory-node |
+| 2026-09-17 18:31:12 -0400 | GuitarAlchemist | refactor: drop the WoT Memory node, which faked every result |
+| 2026-09-17 18:20:58 -0400 | Stephane Pareilleux | Merge pull request #302 from GuitarAlchemist/refactor/44-workflow-executor |
+| 2026-09-17 18:13:20 -0400 | GuitarAlchemist | refactor: pick a workflow executor instead of branching on --cortex |
+| 2026-09-17 16:40:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-17 13:00:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-17 09:00:17 -0400 | Stephane Pareilleux | Merge pull request #301 from GuitarAlchemist/refactor/44-workflow-golden |
 | 2026-09-17 08:56:12 -0400 | GuitarAlchemist | refactor: build the WoT golden record in one place |
 | 2026-09-17 08:45:47 -0400 | Stephane Pareilleux | Merge pull request #299 from GuitarAlchemist/refactor/44-workflow-load |
@@ -14,18 +26,6 @@
 | 2026-09-17 00:48:07 -0400 | Stephane Pareilleux | Merge pull request #297 from GuitarAlchemist/refactor/280-thought-graph |
 | 2026-09-17 00:47:07 -0400 | GuitarAlchemist | refactor: name the reflection modules by what they reflect on |
 | 2026-09-17 00:38:50 -0400 | GuitarAlchemist | refactor: move the Graph-of-Thoughts engine out of Patterns.fs |
-| 2026-09-17 00:24:02 -0400 | Stephane Pareilleux | Merge pull request #296 from GuitarAlchemist/fix/294-selftrain-holdout |
-| 2026-09-17 00:13:23 -0400 | GuitarAlchemist | fix: hold out benchmark problems from self-train so its A/B measures generalisation |
-| 2026-09-16 23:12:43 -0400 | Stephane Pareilleux | Merge pull request #295 from GuitarAlchemist/docs/249-problem-pools |
-| 2026-09-16 23:12:36 -0400 | Stephane Pareilleux | Merge pull request #293 from GuitarAlchemist/chore/246-delete-dead-retroaction-cycle |
-| 2026-09-16 23:09:18 -0400 | GuitarAlchemist | docs: name the curriculum/benchmark problem split in the glossary |
-| 2026-09-16 23:06:33 -0400 | GuitarAlchemist | chore: delete RetroactionLoop's never-called learning cycle |
-| 2026-09-16 21:07:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-16 16:34:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-16 10:39:57 -0400 | Stephane Pareilleux | Merge pull request #292 from GuitarAlchemist/refactor/245-execute-task-gate |
-| 2026-09-16 10:36:12 -0400 | GuitarAlchemist | refactor: name executeTask's ledger gate and prompt sections as pure functions |
-| 2026-09-16 10:18:17 -0400 | Stephane Pareilleux | Merge pull request #291 from GuitarAlchemist/refactor/245-gate-process-seam |
-| 2026-09-16 10:10:55 -0400 | GuitarAlchemist | refactor: give SelfHostingGate's git/dotnet orchestration a test seam |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-17 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-17 23:36 UTC.*
