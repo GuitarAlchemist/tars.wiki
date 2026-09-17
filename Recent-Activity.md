@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
-| 2026-09-16 08:56:20 -0400 | Stephane Pareilleux | Merge pull request #285 from GuitarAlchemist/fix/247-seeder-store-seam |
-| 2026-09-16 08:52:53 -0400 | GuitarAlchemist | fix: stop GaPatternSeeder's test writing to the real promotion store |
-| 2026-09-16 08:47:21 -0400 | Stephane Pareilleux | Merge pull request #283 from GuitarAlchemist/fix/265-promotion-index-roundtrip |
-| 2026-09-16 08:44:00 -0400 | GuitarAlchemist | test: pin the promotion index handoff between Evolution and Cortex |
-| 2026-09-16 12:16:54 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-15 21:06:05 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-15 16:41:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-15 12:19:41 -0400 | Stephane Pareilleux | Merge pull request #282 from GuitarAlchemist/fix/272-permission-globs |
-| 2026-09-15 12:15:26 -0400 | GuitarAlchemist | fix: a path with a .. segment never matches a permission prefix |
-| 2026-09-15 12:01:55 -0400 | GuitarAlchemist | fix: match glob permission patterns and normalize path separators |
-| 2026-09-15 13:00:55 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-15 03:59:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-14 21:41:39 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-14 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-14 03:26:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-14 03:19:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-13 22:29:52 -0400 | Stephane Pareilleux | Merge pull request #279 from GuitarAlchemist/refactor/225-drop-dead-wot-models |
-| 2026-09-13 22:26:48 -0400 | GuitarAlchemist | refactor: delete the dead WoTNode/RouterDecision copies in Patterns.fs |
-| 2026-09-13 22:16:29 -0400 | Stephane Pareilleux | Merge pull request #278 from GuitarAlchemist/refactor/243-one-cognitive-mode |
-| 2026-09-13 22:09:54 -0400 | GuitarAlchemist | refactor: one CognitiveMode type and decision rule |
+| 2026-09-17 09:00:17 -0400 | Stephane Pareilleux | Merge pull request #301 from GuitarAlchemist/refactor/44-workflow-golden |
+| 2026-09-17 08:56:12 -0400 | GuitarAlchemist | refactor: build the WoT golden record in one place |
+| 2026-09-17 08:45:47 -0400 | Stephane Pareilleux | Merge pull request #299 from GuitarAlchemist/refactor/44-workflow-load |
+| 2026-09-17 01:05:54 -0400 | GuitarAlchemist | refactor: load and run .wot.trsx workflows outside WotCommand |
+| 2026-09-17 00:51:12 -0400 | Stephane Pareilleux | Merge pull request #298 from GuitarAlchemist/refactor/280-reflection-names |
+| 2026-09-17 00:48:07 -0400 | Stephane Pareilleux | Merge pull request #297 from GuitarAlchemist/refactor/280-thought-graph |
+| 2026-09-17 00:47:07 -0400 | GuitarAlchemist | refactor: name the reflection modules by what they reflect on |
+| 2026-09-17 00:38:50 -0400 | GuitarAlchemist | refactor: move the Graph-of-Thoughts engine out of Patterns.fs |
+| 2026-09-17 00:24:02 -0400 | Stephane Pareilleux | Merge pull request #296 from GuitarAlchemist/fix/294-selftrain-holdout |
+| 2026-09-17 00:13:23 -0400 | GuitarAlchemist | fix: hold out benchmark problems from self-train so its A/B measures generalisation |
+| 2026-09-16 23:12:43 -0400 | Stephane Pareilleux | Merge pull request #295 from GuitarAlchemist/docs/249-problem-pools |
+| 2026-09-16 23:12:36 -0400 | Stephane Pareilleux | Merge pull request #293 from GuitarAlchemist/chore/246-delete-dead-retroaction-cycle |
+| 2026-09-16 23:09:18 -0400 | GuitarAlchemist | docs: name the curriculum/benchmark problem split in the glossary |
+| 2026-09-16 23:06:33 -0400 | GuitarAlchemist | chore: delete RetroactionLoop's never-called learning cycle |
+| 2026-09-16 21:07:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-16 16:34:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-16 10:39:57 -0400 | Stephane Pareilleux | Merge pull request #292 from GuitarAlchemist/refactor/245-execute-task-gate |
+| 2026-09-16 10:36:12 -0400 | GuitarAlchemist | refactor: name executeTask's ledger gate and prompt sections as pure functions |
+| 2026-09-16 10:18:17 -0400 | Stephane Pareilleux | Merge pull request #291 from GuitarAlchemist/refactor/245-gate-process-seam |
+| 2026-09-16 10:10:55 -0400 | GuitarAlchemist | refactor: give SelfHostingGate's git/dotnet orchestration a test seam |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-16 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-17 13:00 UTC.*
