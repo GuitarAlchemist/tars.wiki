@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-22 21:06:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-22 16:41:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-22 13:01:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-21 21:52:16 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-21 13:01:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-20 15:49:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-09-17 18:41:59 -0400 | GuitarAlchemist | fix: make the Diode combinator actually prevent cycles, drop EntityExtractor |
 | 2026-09-17 18:34:11 -0400 | Stephane Pareilleux | Merge pull request #303 from GuitarAlchemist/refactor/250-drop-memory-node |
 | 2026-09-17 18:31:12 -0400 | GuitarAlchemist | refactor: drop the WoT Memory node, which faked every result |
-| 2026-09-17 18:20:58 -0400 | Stephane Pareilleux | Merge pull request #302 from GuitarAlchemist/refactor/44-workflow-executor |
-| 2026-09-17 18:13:20 -0400 | GuitarAlchemist | refactor: pick a workflow executor instead of branching on --cortex |
-| 2026-09-17 16:40:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-22 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-23 13:00 UTC.*
