@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-23 22:33:20 -0400 | Stephane Pareilleux | Merge pull request #315 from GuitarAlchemist/feat/jev-intent |
+| 2026-09-23 22:26:52 -0400 | GuitarAlchemist | fix: bound what the intent classifier sends, so the typed path can actually run |
+| 2026-09-23 21:54:36 -0400 | GuitarAlchemist | feat: classify intent as a closed choice instead of prose mapped back by similarity |
+| 2026-09-23 21:38:13 -0400 | Stephane Pareilleux | Merge pull request #314 from GuitarAlchemist/fix/jev-rounding |
+| 2026-09-23 21:33:44 -0400 | GuitarAlchemist | fix: allow for Jev's rounding when checking a reply against itself |
+| 2026-09-23 19:59:56 -0400 | Stephane Pareilleux | Merge pull request #313 from GuitarAlchemist/feat/jev-probe |
+| 2026-09-23 19:55:26 -0400 | GuitarAlchemist | feat: add a bounded Jev probe so the contract can be checked against the real model |
+| 2026-09-23 21:20:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-23 16:34:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-23 09:45:16 -0400 | Stephane Pareilleux | Merge pull request #312 from GuitarAlchemist/feat/jev-decide-seam |
+| 2026-09-23 09:41:18 -0400 | GuitarAlchemist | feat: let WoT Decide nodes answer as a typed choice, and fail honestly |
+| 2026-09-23 09:39:37 -0400 | Stephane Pareilleux | Merge pull request #311 from GuitarAlchemist/feat/jev-systemone-port |
+| 2026-09-23 09:15:45 -0400 | GuitarAlchemist | feat: port the TypeSafe System One (Jev) decision contract to F# |
+| 2026-09-23 13:01:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-22 21:06:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-22 16:41:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-22 13:01:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-21 21:52:16 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-09-21 13:01:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-20 15:49:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-20 13:29:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-19 15:42:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-19 14:12:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-18 16:11:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-18 13:01:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-17 23:37:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-17 19:16:53 -0400 | Stephane Pareilleux | Merge pull request #308 from GuitarAlchemist/fix/241-codebase-index |
-| 2026-09-17 19:13:27 -0400 | GuitarAlchemist | fix: give the codebase search tools an index that exists |
-| 2026-09-17 18:57:48 -0400 | Stephane Pareilleux | Merge pull request #306 from GuitarAlchemist/fix/252-maf-tools-claim |
-| 2026-09-17 18:54:27 -0400 | GuitarAlchemist | fix: stop agent run claiming it adapted tools it never used |
-| 2026-09-17 18:45:55 -0400 | Stephane Pareilleux | Merge pull request #304 from GuitarAlchemist/fix/248-diode-and-entity-extractor |
-| 2026-09-17 18:41:59 -0400 | GuitarAlchemist | fix: make the Diode combinator actually prevent cycles, drop EntityExtractor |
-| 2026-09-17 18:34:11 -0400 | Stephane Pareilleux | Merge pull request #303 from GuitarAlchemist/refactor/250-drop-memory-node |
-| 2026-09-17 18:31:12 -0400 | GuitarAlchemist | refactor: drop the WoT Memory node, which faked every result |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-23 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-24 13:01 UTC.*
