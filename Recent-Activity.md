@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-25 08:48:27 -0400 | Stephane Pareilleux | Merge pull request #318 from GuitarAlchemist/fix/jev-rounding-floor |
+| 2026-09-25 08:40:25 -0400 | GuitarAlchemist | fix: floor the rounding slack, and repair three files written in cp1252 |
+| 2026-09-24 21:22:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-24 16:54:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-24 09:12:57 -0400 | Stephane Pareilleux | Merge pull request #316 from GuitarAlchemist/fix/305-tool-calling |
+| 2026-09-24 09:05:44 -0400 | GuitarAlchemist | fix: carry the assistant's own tool calls, and offer tools on the OpenAI wire |
+| 2026-09-24 13:01:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-24 01:05:57 -0400 | GuitarAlchemist | fix: close the tool-calling loop through the ILlmService/IChatClient bridge (#305) |
 | 2026-09-23 22:33:20 -0400 | Stephane Pareilleux | Merge pull request #315 from GuitarAlchemist/feat/jev-intent |
 | 2026-09-23 22:26:52 -0400 | GuitarAlchemist | fix: bound what the intent classifier sends, so the typed path can actually run |
 | 2026-09-23 21:54:36 -0400 | GuitarAlchemist | feat: classify intent as a closed choice instead of prose mapped back by similarity |
@@ -18,14 +26,6 @@
 | 2026-09-23 09:45:16 -0400 | Stephane Pareilleux | Merge pull request #312 from GuitarAlchemist/feat/jev-decide-seam |
 | 2026-09-23 09:41:18 -0400 | GuitarAlchemist | feat: let WoT Decide nodes answer as a typed choice, and fail honestly |
 | 2026-09-23 09:39:37 -0400 | Stephane Pareilleux | Merge pull request #311 from GuitarAlchemist/feat/jev-systemone-port |
-| 2026-09-23 09:15:45 -0400 | GuitarAlchemist | feat: port the TypeSafe System One (Jev) decision contract to F# |
-| 2026-09-23 13:01:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-22 21:06:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-22 16:41:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-22 13:01:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-21 21:52:16 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-09-21 13:01:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-20 15:49:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-24 13:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-25 13:01 UTC.*
