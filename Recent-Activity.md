@@ -6,6 +6,11 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-26 22:28:01 -0400 | Stephane Pareilleux | fix: stop chunking from silently deleting text (#328) |
+| 2026-09-26 20:54:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-26 14:21:55 -0400 | Stephane Pareilleux | fix: match pattern-kind ids on the whole name, not a substring (#325) |
+| 2026-09-26 12:34:49 -0400 | Stephane Pareilleux | fix: let the Ollama server say which models it has (#324) |
+| 2026-09-26 16:09:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-26 15:29:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-25 22:02:02 -0400 | Stephane Pareilleux | fix: stop three failures from reporting themselves as successes (#323) |
 | 2026-09-25 22:01:55 -0400 | Stephane Pareilleux | fix: stop sending local embedding text to api.openai.com (#321) |
@@ -21,11 +26,6 @@
 | 2026-09-24 21:22:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-24 16:54:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-24 09:12:57 -0400 | Stephane Pareilleux | Merge pull request #316 from GuitarAlchemist/fix/305-tool-calling |
-| 2026-09-24 09:05:44 -0400 | GuitarAlchemist | fix: carry the assistant's own tool calls, and offer tools on the OpenAI wire |
-| 2026-09-24 13:01:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-24 01:05:57 -0400 | GuitarAlchemist | fix: close the tool-calling loop through the ILlmService/IChatClient bridge (#305) |
-| 2026-09-23 22:33:20 -0400 | Stephane Pareilleux | Merge pull request #315 from GuitarAlchemist/feat/jev-intent |
-| 2026-09-23 22:26:52 -0400 | GuitarAlchemist | fix: bound what the intent classifier sends, so the typed path can actually run |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-26 15:29 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-27 14:00 UTC.*
