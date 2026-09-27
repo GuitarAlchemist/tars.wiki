@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-27 15:24:38 -0400 | Stephane Pareilleux | feat: describe what a tool expects and what running it does (#330) |
+| 2026-09-27 18:08:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 16:45:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 10:48:50 -0400 | Stephane Pareilleux | fix: report the number of lines a file has, not the number that are not empty (#329) |
 | 2026-09-27 14:00:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-09-25 16:57:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-25 14:03:58 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-25 13:02:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-25 08:48:27 -0400 | Stephane Pareilleux | Merge pull request #318 from GuitarAlchemist/fix/jev-rounding-floor |
-| 2026-09-25 08:40:25 -0400 | GuitarAlchemist | fix: floor the rounding slack, and repair three files written in cp1252 |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-27 18:08 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-27 23:25 UTC.*
