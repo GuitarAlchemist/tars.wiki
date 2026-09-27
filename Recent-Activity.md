@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-27 16:45:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-27 10:48:50 -0400 | Stephane Pareilleux | fix: report the number of lines a file has, not the number that are not empty (#329) |
+| 2026-09-27 14:00:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-26 22:28:01 -0400 | Stephane Pareilleux | fix: stop chunking from silently deleting text (#328) |
 | 2026-09-26 20:54:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-26 14:21:55 -0400 | Stephane Pareilleux | fix: match pattern-kind ids on the whole name, not a substring (#325) |
@@ -23,9 +26,6 @@
 | 2026-09-25 13:02:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-25 08:48:27 -0400 | Stephane Pareilleux | Merge pull request #318 from GuitarAlchemist/fix/jev-rounding-floor |
 | 2026-09-25 08:40:25 -0400 | GuitarAlchemist | fix: floor the rounding slack, and repair three files written in cp1252 |
-| 2026-09-24 21:22:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-24 16:54:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-24 09:12:57 -0400 | Stephane Pareilleux | Merge pull request #316 from GuitarAlchemist/fix/305-tool-calling |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-27 14:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-27 18:08 UTC.*
