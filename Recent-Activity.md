@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-28 03:25:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 03:02:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 02:15:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 02:14:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-09-25 22:01:55 -0400 | Stephane Pareilleux | fix: stop sending local embedding text to api.openai.com (#321) |
 | 2026-09-25 21:36:34 -0400 | Stephane Pareilleux | fix: poll the stream in one task instead of a task per wait (#322) |
 | 2026-09-25 20:46:58 -0400 | Stephane Pareilleux | Merge pull request #320 from GuitarAlchemist/fix/317-streaming-tools |
-| 2026-09-25 18:01:37 -0400 | GuitarAlchemist | fix: make the streaming path keep tool calls, failures and its own Current (#317) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-28 03:25 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-28 03:45 UTC.*
