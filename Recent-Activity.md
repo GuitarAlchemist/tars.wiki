@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-28 01:08:49 -0400 | Stephane Pareilleux | feat: check a graph before running it, and refuse to run what nobody approved (graph editor, slice 3 of 3) (#336) |
+| 2026-09-28 01:03:04 -0400 | Stephane Pareilleux | feat: tell an editor what can go in a graph (graph editor, slice 2 of 3) (#332) |
+| 2026-09-28 03:45:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 03:25:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 03:02:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 02:15:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-09-26 16:09:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-26 15:29:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-25 22:02:02 -0400 | Stephane Pareilleux | fix: stop three failures from reporting themselves as successes (#323) |
-| 2026-09-25 22:01:55 -0400 | Stephane Pareilleux | fix: stop sending local embedding text to api.openai.com (#321) |
-| 2026-09-25 21:36:34 -0400 | Stephane Pareilleux | fix: poll the stream in one task instead of a task per wait (#322) |
-| 2026-09-25 20:46:58 -0400 | Stephane Pareilleux | Merge pull request #320 from GuitarAlchemist/fix/317-streaming-tools |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-28 03:45 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-28 13:00 UTC.*
