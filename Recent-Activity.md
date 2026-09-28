@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-28 02:15:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 02:14:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 23:25:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 15:24:38 -0400 | Stephane Pareilleux | feat: describe what a tool expects and what running it does (#330) |
@@ -25,7 +26,6 @@
 | 2026-09-25 20:46:58 -0400 | Stephane Pareilleux | Merge pull request #320 from GuitarAlchemist/fix/317-streaming-tools |
 | 2026-09-25 18:01:37 -0400 | GuitarAlchemist | fix: make the streaming path keep tool calls, failures and its own Current (#317) |
 | 2026-09-25 21:48:35 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-25 16:57:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-28 02:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-28 03:02 UTC.*
