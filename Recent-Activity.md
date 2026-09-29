@@ -6,6 +6,15 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-29 08:51:28 -0400 | Stephane Pareilleux | feat: check a graph's policy against the tier each node declares (#344) |
+| 2026-09-28 22:00:57 -0400 | Stephane Pareilleux | fix: stop opening every internal of Tars.Core to reach one test hook (#343) |
+| 2026-09-28 23:06:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-28 10:33:56 -0400 | Stephane Pareilleux | feat: move the approval decision into a seam both bridges call (#342) |
+| 2026-09-28 10:31:16 -0400 | Stephane Pareilleux | docs: say that the approval tiers are about integrity, not confidentiality (#341) |
+| 2026-09-28 09:31:31 -0400 | Stephane Pareilleux | refactor: give the approval gate a name and a function of its own (#340) |
+| 2026-09-28 09:26:07 -0400 | Stephane Pareilleux | test: run one graph through the real executor, and assert responses as JSON (#339) |
+| 2026-09-28 09:08:51 -0400 | Stephane Pareilleux | fix: say something about the two fields a graph could get wrong in silence (#338) |
+| 2026-09-28 13:00:35 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-28 01:08:49 -0400 | Stephane Pareilleux | feat: check a graph before running it, and refuse to run what nobody approved (graph editor, slice 3 of 3) (#336) |
 | 2026-09-28 01:03:04 -0400 | Stephane Pareilleux | feat: tell an editor what can go in a graph (graph editor, slice 2 of 3) (#332) |
 | 2026-09-28 03:45:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -17,15 +26,6 @@
 | 2026-09-27 15:24:38 -0400 | Stephane Pareilleux | feat: describe what a tool expects and what running it does (#330) |
 | 2026-09-27 18:08:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-27 16:45:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-27 10:48:50 -0400 | Stephane Pareilleux | fix: report the number of lines a file has, not the number that are not empty (#329) |
-| 2026-09-27 14:00:49 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-26 22:28:01 -0400 | Stephane Pareilleux | fix: stop chunking from silently deleting text (#328) |
-| 2026-09-26 20:54:07 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-26 14:21:55 -0400 | Stephane Pareilleux | fix: match pattern-kind ids on the whole name, not a substring (#325) |
-| 2026-09-26 12:34:49 -0400 | Stephane Pareilleux | fix: let the Ollama server say which models it has (#324) |
-| 2026-09-26 16:09:13 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-26 15:29:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-25 22:02:02 -0400 | Stephane Pareilleux | fix: stop three failures from reporting themselves as successes (#323) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-28 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-29 13:00 UTC.*
