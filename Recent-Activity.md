@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-09-29 23:58:35 -0400 | Stephane Pareilleux | fix: never count an invariant nobody checked as a pass (#350) |
+| 2026-09-29 23:48:26 -0400 | Stephane Pareilleux | refactor: drop PromotionPipeline.govern, which nothing called (#310) (#351) |
+| 2026-09-29 23:48:20 -0400 | Stephane Pareilleux | fix: stop the Postgres vector store dropping its table on every start (#284) (#349) |
+| 2026-09-29 23:29:24 -0400 | Stephane Pareilleux | fix: reassemble streamed tool calls, and read Ollama's object arguments (#317) (#348) |
+| 2026-09-29 22:05:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-29 09:01:14 -0400 | Stephane Pareilleux | Add the missing MIT LICENSE the README advertises, and stop tracking the committed tts-venv (#307) |
+| 2026-09-29 09:00:49 -0400 | Stephane Pareilleux | fix: skip what depends on a failed node, and stop passing its stand-in on (#345) |
+| 2026-09-29 13:00:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-29 08:51:28 -0400 | Stephane Pareilleux | feat: check a graph's policy against the tier each node declares (#344) |
 | 2026-09-28 22:00:57 -0400 | Stephane Pareilleux | fix: stop opening every internal of Tars.Core to reach one test hook (#343) |
 | 2026-09-28 23:06:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -18,14 +26,6 @@
 | 2026-09-28 01:08:49 -0400 | Stephane Pareilleux | feat: check a graph before running it, and refuse to run what nobody approved (graph editor, slice 3 of 3) (#336) |
 | 2026-09-28 01:03:04 -0400 | Stephane Pareilleux | feat: tell an editor what can go in a graph (graph editor, slice 2 of 3) (#332) |
 | 2026-09-28 03:45:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-28 03:25:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-28 03:02:34 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-28 02:15:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-28 02:14:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-27 23:25:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-27 15:24:38 -0400 | Stephane Pareilleux | feat: describe what a tool expects and what running it does (#330) |
-| 2026-09-27 18:08:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-27 16:45:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-29 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-09-30 15:01 UTC.*
