@@ -6,26 +6,26 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-01 08:42:17 -0400 | Stephane Pareilleux | feat: record the real model and the evolve cycle on each benchmark run (#363) |
+| 2026-09-30 19:38:40 -0400 | Stephane Pareilleux | feat: add TARS as a third, advisory reviewer in the cross-review (#362) |
+| 2026-09-30 18:30:06 -0400 | Stephane Pareilleux | feat: combine Codex and Claude reviews into one cross-review verdict (#361) |
+| 2026-09-30 22:04:47 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-09-30 16:47:42 -0400 | Stephane Pareilleux | fix: stop reporting a refused search as finding nothing (#360) |
+| 2026-09-30 16:25:03 -0400 | Stephane Pareilleux | fix: list small directories, report failed saves, stop generating empty tests (#359) |
+| 2026-09-30 16:04:14 -0400 | Stephane Pareilleux | fix: stop tools reporting switches, registries and runs that do not exist (#358) |
+| 2026-09-30 15:41:15 -0400 | Stephane Pareilleux | fix: stop agent tools answering for agents nobody reached (#357) |
+| 2026-09-30 15:05:44 -0400 | Stephane Pareilleux | fix: stop swarm workers reporting, and teaching, reasoning they never did (#356) |
+| 2026-09-30 14:50:45 -0400 | Stephane Pareilleux | fix: stop the Claude Code bridge passing checks nobody ran (#354) |
+| 2026-09-30 14:38:43 -0400 | Stephane Pareilleux | fix: fail a Tool node whose tool is not registered, instead of inventing its output (#355) |
+| 2026-09-30 14:16:52 -0400 | Stephane Pareilleux | fix: size the Postgres table for mxbai at 1024, not 512 (#352) |
+| 2026-09-30 13:49:21 -0400 | Stephane Pareilleux | fix: stop the MCP server reporting research it never did (#353) |
+| 2026-09-30 15:01:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-29 23:58:35 -0400 | Stephane Pareilleux | fix: never count an invariant nobody checked as a pass (#350) |
 | 2026-09-29 23:48:26 -0400 | Stephane Pareilleux | refactor: drop PromotionPipeline.govern, which nothing called (#310) (#351) |
 | 2026-09-29 23:48:20 -0400 | Stephane Pareilleux | fix: stop the Postgres vector store dropping its table on every start (#284) (#349) |
 | 2026-09-29 23:29:24 -0400 | Stephane Pareilleux | fix: reassemble streamed tool calls, and read Ollama's object arguments (#317) (#348) |
 | 2026-09-29 22:05:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-09-29 09:01:14 -0400 | Stephane Pareilleux | Add the missing MIT LICENSE the README advertises, and stop tracking the committed tts-venv (#307) |
-| 2026-09-29 09:00:49 -0400 | Stephane Pareilleux | fix: skip what depends on a failed node, and stop passing its stand-in on (#345) |
-| 2026-09-29 13:00:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-29 08:51:28 -0400 | Stephane Pareilleux | feat: check a graph's policy against the tier each node declares (#344) |
-| 2026-09-28 22:00:57 -0400 | Stephane Pareilleux | fix: stop opening every internal of Tars.Core to reach one test hook (#343) |
-| 2026-09-28 23:06:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-28 10:33:56 -0400 | Stephane Pareilleux | feat: move the approval decision into a seam both bridges call (#342) |
-| 2026-09-28 10:31:16 -0400 | Stephane Pareilleux | docs: say that the approval tiers are about integrity, not confidentiality (#341) |
-| 2026-09-28 09:31:31 -0400 | Stephane Pareilleux | refactor: give the approval gate a name and a function of its own (#340) |
-| 2026-09-28 09:26:07 -0400 | Stephane Pareilleux | test: run one graph through the real executor, and assert responses as JSON (#339) |
-| 2026-09-28 09:08:51 -0400 | Stephane Pareilleux | fix: say something about the two fields a graph could get wrong in silence (#338) |
-| 2026-09-28 13:00:35 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-28 01:08:49 -0400 | Stephane Pareilleux | feat: check a graph before running it, and refuse to run what nobody approved (graph editor, slice 3 of 3) (#336) |
-| 2026-09-28 01:03:04 -0400 | Stephane Pareilleux | feat: tell an editor what can go in a graph (graph editor, slice 2 of 3) (#332) |
-| 2026-09-28 03:45:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-09-30 15:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-01 13:00 UTC.*
