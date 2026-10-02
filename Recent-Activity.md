@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 20:07:41 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
+| 2026-10-02 20:07:19 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-02 20:07:04 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-02 20:06:51 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-10-02 20:06:39 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-01 13:16:51 -0400 | Stephane Pareilleux | fix: let the evolve executor see its task (#366) |
 | 2026-10-01 09:05:22 -0400 | Stephane Pareilleux | fix: retry a prose curriculum answer with the schema-constrained call (#364) |
 | 2026-10-01 13:00:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-01 08:42:17 -0400 | Stephane Pareilleux | feat: record the real model and the evolve cycle on each benchmark run (#363) |
-| 2026-09-30 19:38:40 -0400 | Stephane Pareilleux | feat: add TARS as a third, advisory reviewer in the cross-review (#362) |
 
 ---
 *Auto-generated from git history. Last synced: 2026-10-02 20:07 UTC.*
