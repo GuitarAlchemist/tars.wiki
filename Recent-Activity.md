@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 21:15:25 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-02 17:00:59 -0400 | Stephane Pareilleux | fix: open System in the scripts evolve runs with --run-code (#375) |
 | 2026-10-02 20:28:51 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-10-02 16:13:03 -0400 | Stephane Pareilleux | fix: keep past evolve tasks out of the related code context (#374) |
@@ -25,7 +26,6 @@
 | 2026-10-01 22:41:35 -0400 | Stephane Pareilleux | fix: give the evolve executor a workspace outside the repository (#370) |
 | 2026-10-01 21:52:02 -0400 | Stephane Pareilleux | fix: send an evolve answer that shows no code back to the executor (#368) |
 | 2026-10-01 21:30:49 -0400 | Stephane Pareilleux | fix: return Failure from the agent loop when a step fails (#369) |
-| 2026-10-01 18:48:15 -0400 | Stephane Pareilleux | fix: measure an evolve task's duration instead of making it up (#367) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-02 21:15 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-02 22:00 UTC.*
