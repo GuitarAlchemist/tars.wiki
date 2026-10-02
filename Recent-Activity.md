@@ -6,6 +6,17 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 08:54:57 -0400 | Stephane Pareilleux | fix: ask the evolve executor for its code, not for exploring the project (#373) |
+| 2026-10-02 00:57:49 -0400 | Stephane Pareilleux | fix: make evolve's curriculum tasks concrete (#372) |
+| 2026-10-02 00:05:15 -0400 | Stephane Pareilleux | fix: run the evolve executor's code with --run-code and send failures back once (#371) |
+| 2026-10-01 22:41:35 -0400 | Stephane Pareilleux | fix: give the evolve executor a workspace outside the repository (#370) |
+| 2026-10-01 21:52:02 -0400 | Stephane Pareilleux | fix: send an evolve answer that shows no code back to the executor (#368) |
+| 2026-10-01 21:30:49 -0400 | Stephane Pareilleux | fix: return Failure from the agent loop when a step fails (#369) |
+| 2026-10-01 18:48:15 -0400 | Stephane Pareilleux | fix: measure an evolve task's duration instead of making it up (#367) |
+| 2026-10-01 22:31:55 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-10-01 13:16:51 -0400 | Stephane Pareilleux | fix: let the evolve executor see its task (#366) |
+| 2026-10-01 09:05:22 -0400 | Stephane Pareilleux | fix: retry a prose curriculum answer with the schema-constrained call (#364) |
+| 2026-10-01 13:00:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-01 08:42:17 -0400 | Stephane Pareilleux | feat: record the real model and the evolve cycle on each benchmark run (#363) |
 | 2026-09-30 19:38:40 -0400 | Stephane Pareilleux | feat: add TARS as a third, advisory reviewer in the cross-review (#362) |
 | 2026-09-30 18:30:06 -0400 | Stephane Pareilleux | feat: combine Codex and Claude reviews into one cross-review verdict (#361) |
@@ -15,17 +26,6 @@
 | 2026-09-30 16:04:14 -0400 | Stephane Pareilleux | fix: stop tools reporting switches, registries and runs that do not exist (#358) |
 | 2026-09-30 15:41:15 -0400 | Stephane Pareilleux | fix: stop agent tools answering for agents nobody reached (#357) |
 | 2026-09-30 15:05:44 -0400 | Stephane Pareilleux | fix: stop swarm workers reporting, and teaching, reasoning they never did (#356) |
-| 2026-09-30 14:50:45 -0400 | Stephane Pareilleux | fix: stop the Claude Code bridge passing checks nobody ran (#354) |
-| 2026-09-30 14:38:43 -0400 | Stephane Pareilleux | fix: fail a Tool node whose tool is not registered, instead of inventing its output (#355) |
-| 2026-09-30 14:16:52 -0400 | Stephane Pareilleux | fix: size the Postgres table for mxbai at 1024, not 512 (#352) |
-| 2026-09-30 13:49:21 -0400 | Stephane Pareilleux | fix: stop the MCP server reporting research it never did (#353) |
-| 2026-09-30 15:01:15 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-29 23:58:35 -0400 | Stephane Pareilleux | fix: never count an invariant nobody checked as a pass (#350) |
-| 2026-09-29 23:48:26 -0400 | Stephane Pareilleux | refactor: drop PromotionPipeline.govern, which nothing called (#310) (#351) |
-| 2026-09-29 23:48:20 -0400 | Stephane Pareilleux | fix: stop the Postgres vector store dropping its table on every start (#284) (#349) |
-| 2026-09-29 23:29:24 -0400 | Stephane Pareilleux | fix: reassemble streamed tool calls, and read Ollama's object arguments (#317) (#348) |
-| 2026-09-29 22:05:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-09-29 09:01:14 -0400 | Stephane Pareilleux | Add the missing MIT LICENSE the README advertises, and stop tracking the committed tts-venv (#307) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-01 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-02 13:00 UTC.*
