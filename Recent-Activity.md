@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 20:08:18 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
 | 2026-10-02 20:07:41 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-02 20:07:19 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-02 20:07:04 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-01 22:31:55 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-01 13:16:51 -0400 | Stephane Pareilleux | fix: let the evolve executor see its task (#366) |
 | 2026-10-01 09:05:22 -0400 | Stephane Pareilleux | fix: retry a prose curriculum answer with the schema-constrained call (#364) |
-| 2026-10-01 13:00:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-02 20:08 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-02 20:10 UTC.*
