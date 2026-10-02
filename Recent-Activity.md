@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 20:28:51 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-10-02 16:13:03 -0400 | Stephane Pareilleux | fix: keep past evolve tasks out of the related code context (#374) |
 | 2026-10-02 20:08:18 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
 | 2026-10-02 20:07:41 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-01 21:30:49 -0400 | Stephane Pareilleux | fix: return Failure from the agent loop when a step fails (#369) |
 | 2026-10-01 18:48:15 -0400 | Stephane Pareilleux | fix: measure an evolve task's duration instead of making it up (#367) |
 | 2026-10-01 22:31:55 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-10-01 13:16:51 -0400 | Stephane Pareilleux | fix: let the evolve executor see its task (#366) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-02 20:28 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-02 20:29 UTC.*
