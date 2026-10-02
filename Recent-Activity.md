@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 20:07:04 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-02 20:06:51 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-10-02 20:06:39 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-02 20:05:30 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-01 13:00:50 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-01 08:42:17 -0400 | Stephane Pareilleux | feat: record the real model and the evolve cycle on each benchmark run (#363) |
 | 2026-09-30 19:38:40 -0400 | Stephane Pareilleux | feat: add TARS as a third, advisory reviewer in the cross-review (#362) |
-| 2026-09-30 18:30:06 -0400 | Stephane Pareilleux | feat: combine Codex and Claude reviews into one cross-review verdict (#361) |
 
 ---
 *Auto-generated from git history. Last synced: 2026-10-02 20:07 UTC.*
