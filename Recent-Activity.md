@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-02 20:05:10 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-10-02 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-02 08:54:57 -0400 | Stephane Pareilleux | fix: ask the evolve executor for its code, not for exploring the project (#373) |
 | 2026-10-02 00:57:49 -0400 | Stephane Pareilleux | fix: make evolve's curriculum tasks concrete (#372) |
@@ -25,7 +26,6 @@
 | 2026-09-30 16:47:42 -0400 | Stephane Pareilleux | fix: stop reporting a refused search as finding nothing (#360) |
 | 2026-09-30 16:25:03 -0400 | Stephane Pareilleux | fix: list small directories, report failed saves, stop generating empty tests (#359) |
 | 2026-09-30 16:04:14 -0400 | Stephane Pareilleux | fix: stop tools reporting switches, registries and runs that do not exist (#358) |
-| 2026-09-30 15:41:15 -0400 | Stephane Pareilleux | fix: stop agent tools answering for agents nobody reached (#357) |
 
 ---
 *Auto-generated from git history. Last synced: 2026-10-02 20:05 UTC.*
