@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-03 13:27:05 -0400 | Stephane Pareilleux | fix: check evolve's --run-code answers with their validation examples (#376) |
+| 2026-10-03 16:54:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-03 16:02:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-03 14:56:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-03 14:54:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-02 20:05:24 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
 | 2026-10-02 20:05:10 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-10-02 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-02 08:54:57 -0400 | Stephane Pareilleux | fix: ask the evolve executor for its code, not for exploring the project (#373) |
-| 2026-10-02 00:57:49 -0400 | Stephane Pareilleux | fix: make evolve's curriculum tasks concrete (#372) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-03 16:54 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-03 17:54 UTC.*
