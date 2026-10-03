@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-03 16:02:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-03 14:56:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-03 14:54:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-02 22:00:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-02 21:15:25 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-02 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-02 08:54:57 -0400 | Stephane Pareilleux | fix: ask the evolve executor for its code, not for exploring the project (#373) |
 | 2026-10-02 00:57:49 -0400 | Stephane Pareilleux | fix: make evolve's curriculum tasks concrete (#372) |
-| 2026-10-02 00:05:15 -0400 | Stephane Pareilleux | fix: run the evolve executor's code with --run-code and send failures back once (#371) |
-| 2026-10-01 22:41:35 -0400 | Stephane Pareilleux | fix: give the evolve executor a workspace outside the repository (#370) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-03 14:55 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-03 16:54 UTC.*
