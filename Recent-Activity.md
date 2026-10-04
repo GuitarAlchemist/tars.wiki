@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-03 16:43:22 -0400 | Stephane Pareilleux | fix: take the examples of a function or tool the goal names without a signature (#378) |
+| 2026-10-03 20:20:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-03 15:36:25 -0400 | Stephane Pareilleux | feat: answer again while the examples fail, with evolve --run-code (#377) |
 | 2026-10-03 17:54:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-03 13:27:05 -0400 | Stephane Pareilleux | fix: check evolve's --run-code answers with their validation examples (#376) |
@@ -24,8 +26,6 @@
 | 2026-10-02 20:07:04 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-02 20:06:51 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
 | 2026-10-02 20:06:39 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
-| 2026-10-02 20:05:30 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-10-02 20:05:24 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-03 20:20 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-04 03:37 UTC.*
