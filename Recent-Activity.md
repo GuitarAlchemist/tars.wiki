@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-04 15:19:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-04 03:08:31 -0400 | Stephane Pareilleux | feat: let a teacher model write evolve's curriculum and judge the answers (#380) |
 | 2026-10-03 23:50:31 -0400 | Stephane Pareilleux | feat: run evolve on Claude Code with --model claude:<model> (#379) |
 | 2026-10-04 03:37:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-02 16:13:03 -0400 | Stephane Pareilleux | fix: keep past evolve tasks out of the related code context (#374) |
 | 2026-10-02 20:08:18 +0000 | demerzel-bot | chore: update Demerzel submodule (5 commits) |
 | 2026-10-02 20:07:41 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
-| 2026-10-02 20:07:19 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-04 15:18 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-04 15:23 UTC.*
