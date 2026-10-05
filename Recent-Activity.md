@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-05 00:57:36 -0400 | Stephane Pareilleux | fix: keep the teacher's constraints on the code, and judge the code (#382) |
+| 2026-10-04 23:22:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-04 21:07:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-04 15:24:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-04 15:19:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-02 22:00:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-02 21:15:25 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-02 17:00:59 -0400 | Stephane Pareilleux | fix: open System in the scripts evolve runs with --run-code (#375) |
-| 2026-10-02 20:28:51 +0000 | demerzel-bot | chore: update Demerzel submodule (4 commits) |
-| 2026-10-02 16:13:03 -0400 | Stephane Pareilleux | fix: keep past evolve tasks out of the related code context (#374) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-04 23:22 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-05 13:02 UTC.*
