@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-07 00:35:42 -0400 | Stephane Pareilleux | fix: let evolve's --model answer the executor's requests (#383) |
+| 2026-10-06 22:32:59 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
+| 2026-10-06 13:00:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-05 23:55:29 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-05 13:02:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-05 00:57:36 -0400 | Stephane Pareilleux | fix: keep the teacher's constraints on the code, and judge the code (#382) |
@@ -23,9 +26,6 @@
 | 2026-10-03 13:27:05 -0400 | Stephane Pareilleux | fix: check evolve's --run-code answers with their validation examples (#376) |
 | 2026-10-03 16:54:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-03 16:02:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 14:56:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 14:54:22 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-02 22:00:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-06 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-07 13:03 UTC.*
