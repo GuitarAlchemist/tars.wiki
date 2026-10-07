@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-07 17:41:33 -0400 | Stephane Pareilleux | feat: make qwen2.5-coder:14b the CLI's default model (#384) |
+| 2026-10-07 13:03:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-07 00:35:42 -0400 | Stephane Pareilleux | fix: let evolve's --model answer the executor's requests (#383) |
 | 2026-10-06 22:32:59 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-06 13:00:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-03 15:36:25 -0400 | Stephane Pareilleux | feat: answer again while the examples fail, with evolve --run-code (#377) |
 | 2026-10-03 17:54:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-03 13:27:05 -0400 | Stephane Pareilleux | fix: check evolve's --run-code answers with their validation examples (#376) |
-| 2026-10-03 16:54:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 16:02:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-07 13:03 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-07 22:02 UTC.*
