@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-08 00:09:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-07 22:02:18 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
 | 2026-10-07 17:41:33 -0400 | Stephane Pareilleux | feat: make qwen2.5-coder:14b the CLI's default model (#384) |
 | 2026-10-07 13:03:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-03 16:43:22 -0400 | Stephane Pareilleux | fix: take the examples of a function or tool the goal names without a signature (#378) |
 | 2026-10-03 20:20:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-03 15:36:25 -0400 | Stephane Pareilleux | feat: answer again while the examples fail, with evolve --run-code (#377) |
-| 2026-10-03 17:54:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-08 00:09 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-08 13:00 UTC.*
