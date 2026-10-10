@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-09 22:29:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-09 16:39:49 -0400 | Stephane Pareilleux | fix: show the executor every constraint of its task (#386) |
+| 2026-10-09 14:19:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-08 23:09:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-08 13:00:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-08 00:09:57 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-10-04 15:24:11 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-04 15:19:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-04 03:08:31 -0400 | Stephane Pareilleux | feat: let a teacher model write evolve's curriculum and judge the answers (#380) |
-| 2026-10-03 23:50:31 -0400 | Stephane Pareilleux | feat: run evolve on Claude Code with --model claude:<model> (#379) |
-| 2026-10-04 03:37:52 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-03 16:43:22 -0400 | Stephane Pareilleux | fix: take the examples of a function or tool the goal names without a signature (#378) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-09 14:19 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-10 14:25 UTC.*
