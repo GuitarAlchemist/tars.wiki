@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-11 21:42:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-11 16:01:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-11 00:45:43 -0400 | Stephane Pareilleux | feat: send a judge's rejection back to the executor once (#387) |
 | 2026-10-10 19:43:00 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-10 13:41:39 -0400 | Stephane Pareilleux | fix: keep ClaudeCodeBridgeTests out of the user's outcome store (#389) |
@@ -24,8 +26,6 @@
 | 2026-10-06 13:00:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-05 23:55:29 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-05 13:02:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-05 00:57:36 -0400 | Stephane Pareilleux | fix: keep the teacher's constraints on the code, and judge the code (#382) |
-| 2026-10-04 23:22:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-11 16:01 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-12 20:33 UTC.*
