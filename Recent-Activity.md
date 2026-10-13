@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-13 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-12 21:48:19 -0400 | Stephane Pareilleux | feat: keep one line per evolve task in the run's results.jsonl (#391) |
 | 2026-10-13 00:26:21 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-12 20:33:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-07 17:41:33 -0400 | Stephane Pareilleux | feat: make qwen2.5-coder:14b the CLI's default model (#384) |
 | 2026-10-07 13:03:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-07 00:35:42 -0400 | Stephane Pareilleux | fix: let evolve's --model answer the executor's requests (#383) |
-| 2026-10-06 22:32:59 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-13 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-13 20:49 UTC.*
