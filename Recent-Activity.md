@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-12 21:48:19 -0400 | Stephane Pareilleux | feat: keep one line per evolve task in the run's results.jsonl (#391) |
+| 2026-10-13 00:26:21 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-12 20:33:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-11 21:42:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-11 16:01:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-11 00:45:43 -0400 | Stephane Pareilleux | feat: send a judge's rejection back to the executor once (#387) |
@@ -23,9 +26,6 @@
 | 2026-10-07 13:03:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-07 00:35:42 -0400 | Stephane Pareilleux | fix: let evolve's --model answer the executor's requests (#383) |
 | 2026-10-06 22:32:59 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-10-06 13:00:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-05 23:55:29 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-10-05 13:02:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-12 20:33 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-13 13:00 UTC.*
