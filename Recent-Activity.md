@@ -6,6 +6,7 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-14 06:40:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 03:58:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-13 23:58:43 -0400 | Stephane Pareilleux | fix: a benchmark solution that prints PASS and leaves is not validated (#393) |
 | 2026-10-14 03:34:54 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -25,7 +26,6 @@
 | 2026-10-09 22:29:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-09 16:39:49 -0400 | Stephane Pareilleux | fix: show the executor every constraint of its task (#386) |
 | 2026-10-09 14:19:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-08 23:09:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-14 06:39 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-14 12:59 UTC.*
