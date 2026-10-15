@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-14 16:55:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-14 13:00:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 12:59:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 08:59:12 -0400 | Stephane Pareilleux | feat: a hard benchmark bank with its own held-out split (#395) |
 | 2026-10-14 06:40:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-11 00:45:43 -0400 | Stephane Pareilleux | feat: send a judge's rejection back to the executor once (#387) |
 | 2026-10-10 19:43:00 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-10 13:41:39 -0400 | Stephane Pareilleux | fix: keep ClaudeCodeBridgeTests out of the user's outcome store (#389) |
-| 2026-10-10 14:26:01 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-09 22:29:00 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-14 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-15 01:18 UTC.*
