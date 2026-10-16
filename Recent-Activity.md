@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-16 16:24:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-16 09:06:17 -0400 | Stephane Pareilleux | fix: --trace records each call's request (#397) |
+| 2026-10-16 13:01:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-15 16:42:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-15 13:00:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-15 01:19:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-10-13 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-12 21:48:19 -0400 | Stephane Pareilleux | feat: keep one line per evolve task in the run's results.jsonl (#391) |
 | 2026-10-13 00:26:21 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-12 20:33:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-11 21:42:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-11 16:01:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-16 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-16 21:41 UTC.*
