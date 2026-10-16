@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-15 16:42:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-15 13:00:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-15 01:19:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 16:55:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-14 13:00:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-12 20:33:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-11 21:42:37 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-11 16:01:51 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-11 00:45:43 -0400 | Stephane Pareilleux | feat: send a judge's rejection back to the executor once (#387) |
-| 2026-10-10 19:43:00 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-15 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-16 13:00 UTC.*
