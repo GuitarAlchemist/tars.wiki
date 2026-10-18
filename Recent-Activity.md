@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-18 15:40:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-17 20:23:09 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-17 15:28:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-17 15:19:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-16 18:14:12 -0400 | Stephane Pareilleux | feat: count an evolve run's Claude calls by role, against ADR 0005's budget (#396) |
 | 2026-10-16 21:41:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-10-14 03:58:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-13 23:58:43 -0400 | Stephane Pareilleux | fix: a benchmark solution that prints PASS and leaves is not validated (#393) |
 | 2026-10-14 03:34:54 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-13 22:01:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-13 21:56:29 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-10-13 20:49:31 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-17 15:28 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-18 16:06 UTC.*
