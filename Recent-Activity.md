@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-20 19:06:29 -0400 | Stephane Pareilleux | fix: evolve compares the examples' values outside the code's process (#403) |
+| 2026-10-20 19:56:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 16:39:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 04:34:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-17 15:19:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-16 18:14:12 -0400 | Stephane Pareilleux | feat: count an evolve run's Claude calls by role, against ADR 0005's budget (#396) |
 | 2026-10-16 21:41:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-16 16:24:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-16 09:06:17 -0400 | Stephane Pareilleux | fix: --trace records each call's request (#397) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-20 19:56 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-20 23:22 UTC.*
