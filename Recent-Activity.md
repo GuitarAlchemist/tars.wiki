@@ -6,6 +6,14 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-20 16:39:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-20 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-20 04:34:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-19 21:41:40 -0400 | Stephane Pareilleux | fix: the evolve curriculum reads the run's principles itself, without a governor call (#401) |
+| 2026-10-19 21:30:40 -0400 | Stephane Pareilleux | fix: evolve no longer asks the governor to verify a cut-down summary of a finished task (#400) |
+| 2026-10-19 21:28:17 -0400 | Stephane Pareilleux | docs: ADR 0005, park the self-improvement loops that have no verified signal (#390) |
+| 2026-10-20 01:11:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-19 21:11:29 -0400 | Stephane Pareilleux | fix: a benchmark solution that failed its property tests is no success in the outcome store (#398) |
 | 2026-10-19 22:11:32 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 | 2026-10-19 13:00:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-18 20:23:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -18,14 +26,6 @@
 | 2026-10-16 21:41:18 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-16 16:24:53 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-16 09:06:17 -0400 | Stephane Pareilleux | fix: --trace records each call's request (#397) |
-| 2026-10-16 13:01:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-15 16:42:16 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-15 13:00:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-15 01:19:08 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-14 16:55:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-14 13:00:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-14 12:59:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-14 08:59:12 -0400 | Stephane Pareilleux | feat: a hard benchmark bank with its own held-out split (#395) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-20 01:11 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-20 19:56 UTC.*
