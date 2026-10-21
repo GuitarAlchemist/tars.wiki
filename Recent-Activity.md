@@ -6,6 +6,8 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-20 21:07:14 -0400 | Stephane Pareilleux | fix: the benchmark compares the reverse problem's examples outside the solution's process (#404) |
+| 2026-10-21 00:55:31 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 23:22:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 19:06:29 -0400 | Stephane Pareilleux | fix: evolve compares the examples' values outside the code's process (#403) |
 | 2026-10-20 19:56:20 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -24,8 +26,6 @@
 | 2026-10-18 15:40:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-17 20:23:09 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-17 15:28:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-17 15:19:30 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-16 18:14:12 -0400 | Stephane Pareilleux | feat: count an evolve run's Claude calls by role, against ADR 0005's budget (#396) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-21 00:55 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-21 13:00 UTC.*
