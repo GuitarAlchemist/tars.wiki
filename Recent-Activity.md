@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-23 14:51:44 -0400 | Stephane Pareilleux | fix: compare the basic to expert problems' examples outside the solution's process (#405) |
+| 2026-10-23 16:49:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-23 13:00:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-23 01:03:09 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-22 16:57:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-22 13:00:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-10-19 21:41:40 -0400 | Stephane Pareilleux | fix: the evolve curriculum reads the run's principles itself, without a governor call (#401) |
 | 2026-10-19 21:30:40 -0400 | Stephane Pareilleux | fix: evolve no longer asks the governor to verify a cut-down summary of a finished task (#400) |
 | 2026-10-19 21:28:17 -0400 | Stephane Pareilleux | docs: ADR 0005, park the self-improvement loops that have no verified signal (#390) |
-| 2026-10-20 01:11:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-19 21:11:29 -0400 | Stephane Pareilleux | fix: a benchmark solution that failed its property tests is no success in the outcome store (#398) |
-| 2026-10-19 22:11:32 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-23 13:00 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-23 21:46 UTC.*
