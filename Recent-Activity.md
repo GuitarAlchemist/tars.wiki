@@ -6,6 +6,10 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-23 01:03:09 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-22 16:57:14 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-22 13:00:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-10-21 20:52:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-21 16:58:04 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-21 13:00:44 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 21:07:14 -0400 | Stephane Pareilleux | fix: the benchmark compares the reverse problem's examples outside the solution's process (#404) |
@@ -22,10 +26,6 @@
 | 2026-10-20 01:11:41 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-19 21:11:29 -0400 | Stephane Pareilleux | fix: a benchmark solution that failed its property tests is no success in the outcome store (#398) |
 | 2026-10-19 22:11:32 +0000 | demerzel-bot | chore: update Demerzel submodule (2 commits) |
-| 2026-10-19 13:00:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-18 20:23:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-18 16:07:02 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-18 15:40:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-21 20:52 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-23 13:00 UTC.*
