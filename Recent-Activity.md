@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-10-24 01:01:51 -0400 | Stephane Pareilleux | fix: read a run's errors whole before cutting them to 2000 characters (#407) |
+| 2026-10-23 19:39:55 -0400 | Stephane Pareilleux | fix: compare 11 hard problems' results outside the solution's process (#406) |
+| 2026-10-23 21:47:12 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-23 14:51:44 -0400 | Stephane Pareilleux | fix: compare the basic to expert problems' examples outside the solution's process (#405) |
 | 2026-10-23 16:49:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-23 13:00:43 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-10-20 16:39:33 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 13:00:36 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-20 04:34:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-19 21:41:40 -0400 | Stephane Pareilleux | fix: the evolve curriculum reads the run's principles itself, without a governor call (#401) |
-| 2026-10-19 21:30:40 -0400 | Stephane Pareilleux | fix: evolve no longer asks the governor to verify a cut-down summary of a finished task (#400) |
-| 2026-10-19 21:28:17 -0400 | Stephane Pareilleux | docs: ADR 0005, park the self-improvement loops that have no verified signal (#390) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-10-23 21:46 UTC.*
+*Auto-generated from git history. Last synced: 2026-10-24 14:31 UTC.*
