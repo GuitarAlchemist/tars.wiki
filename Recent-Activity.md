@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-03 23:04:10 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-03 00:48:27 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-02 13:26:39 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-01 21:53:42 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-01 15:54:25 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-31 17:12:40 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-10-25 14:12:29 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-24 15:41:47 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-10-24 11:08:13 -0400 | Stephane Pareilleux | fix: compare GaProblemBank's results outside the solution's process (#408) |
-| 2026-10-24 14:31:38 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-10-24 01:01:51 -0400 | Stephane Pareilleux | fix: read a run's errors whole before cutting them to 2000 characters (#407) |
-| 2026-10-23 19:39:55 -0400 | Stephane Pareilleux | fix: compare 11 hard problems' results outside the solution's process (#406) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-02 13:26 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-04 13:37 UTC.*
