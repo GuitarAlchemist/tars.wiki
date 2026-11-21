@@ -6,6 +6,9 @@
 
 | Date | Author | Message |
 |------|--------|---------|
+| 2026-11-20 23:51:59 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-20 00:28:54 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
+| 2026-11-19 13:47:06 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-19 00:06:28 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-18 13:48:03 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-18 01:34:19 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
@@ -23,9 +26,6 @@
 | 2026-11-13 19:26:45 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-13 14:39:46 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 | 2026-11-12 23:24:56 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
-| 2026-11-11 21:55:56 +0000 | demerzel-bot | chore: update Demerzel submodule (3 commits) |
-| 2026-11-11 16:54:02 -0500 | Stephane Pareilleux | Merge pull request #402 from GuitarAlchemist/docs/adr-0005-measured-budget |
-| 2026-11-11 13:24:32 +0000 | demerzel-bot | chore: update Demerzel submodule (1 commits) |
 
 ---
-*Auto-generated from git history. Last synced: 2026-11-19 13:46 UTC.*
+*Auto-generated from git history. Last synced: 2026-11-21 01:15 UTC.*
